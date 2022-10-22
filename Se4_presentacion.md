@@ -17,6 +17,17 @@ Se elaborará un proyecto se4_presentacion_01 con el marco Django que incluya lo
 2. Una barra de navegación que muestre los reconectadores 1, 2, 3 y 4 (RC1, RC2, RC3 y RC4) y en el cuerpo de la respectiva página del reconectador se muestre en tablas inicialmente, las variables de voltaje, corriente, potencia, factor de potencia y estado.
 3. Desde el principio esta información se manejará en una base de datos robusta, de código abierto, que puede ser SQL o Postgres.
 4. De aquí en adelante todos los desarrollos se harán siguiendo las prácticas recomendadas de Integración contínua (CI) y Entrega Continua (CD). Esto significa que se tratarán de seguir los siguientes pasos:
+
+4.1. Se realizará el desarrollo del sitio web con el marco (framework) Django en el computador personal local, utilizando el editor Visual Studio Code.
+4.2. Se subirá el código a Github.
+4.3. El proyecto debe correr primero localmente.
+4.4. Luego correrá en Docker para computador de escritorio.
+4.5. Se utilizará un servicio de pruebas (test).
+4.5. Se registrará la aplicación en GitLabs de Docker.
+4.6. Se correrá la aplicación en Playground with Docker.
+4.7. Se correrá scan para ver las advertencias de seguridad.
+4.8. Se subirá la aplicación a Azure con mi cuenta de Partner.
+
    
 
 
