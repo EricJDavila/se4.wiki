@@ -36,7 +36,7 @@ Se elaborará un proyecto se4_presentacion_01 con el marco Django que incluya lo
 
 4.8. Se subirá la aplicación a Azure con mi cuenta de Partner.
 
-## 1.2. Creación de se4_presentacion_01, Django en ambiente local y en Github, con VS Code
+## 1.2. Creación de se4_presentacion_01 (Django, local + Github, VS Code)
    
 
 
