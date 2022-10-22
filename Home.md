@@ -1,1 +1,11 @@
 Bienvenido al wiki de la solución se4!
+
+La solución estará conformada por 5 proyectos:
+
+A. Adquisición.
+
+B.Transmisión.
+
+C. Análisis.
+
+D. Presentación.
