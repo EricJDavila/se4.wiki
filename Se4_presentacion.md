@@ -37,7 +37,10 @@ Se elaborará un proyecto se4_presentacion_01 con el marco Django que incluya lo
 4.8. Se subirá la aplicación a Azure con mi cuenta de Partner.
 
 ## 1.2. Creación de se4_presentacion_01 (Django, local + Github, VS Code)
-   
+
+### 1.2.1. Configuración inicial del ambiente de desarrollo
+1. Se crea el repositorio se4 en Github. tener en cuenta crear README.md, LICENCE y .gitignore.
+2. Se hace "clone" con Github para computador personal, de este repositorio abriendolo con el computador local.    
 
 
 [Volver a página Home.](https://github.com/EricJDavila/se4/wiki/Home)  
