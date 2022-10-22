@@ -2,10 +2,10 @@ Bienvenido al wiki de la solución se4!
 
 La solución estará conformada por 5 proyectos:
 
-[A. Adquicisión](https://github.com/EricJDavila/se4/wiki/Se4_adquicision)
+[A. Adquicisión.](https://github.com/EricJDavila/se4/wiki/Se4_adquicision)
 
-B.Transmisión.
+[B.Transmisión.](https://github.com/EricJDavila/se4/wiki/Se4_transmision)
 
-C. Análisis.
+[C. Análisis.](https://github.com/EricJDavila/se4/wiki/Se4_analisis)
 
-D. Presentación.
+[D. Presentación.](https://github.com/EricJDavila/se4/wiki/Se4_presentacion)
