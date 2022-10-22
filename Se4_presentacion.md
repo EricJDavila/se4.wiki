@@ -1,3 +1,5 @@
+# Introducción
+
 Esta es la página inicial del proyecto se4_presentacion.
 
 Este proyecto consiste en presentar en tablas y en dashboards los valores de las variables adquiridas desde los controladores de cuatro (4) reconectadores.
@@ -5,5 +7,17 @@ Este proyecto consiste en presentar en tablas y en dashboards los valores de las
 También se incluirá en la presentación los resultados de los análisis de estas variables.
 
 Se pretende que los usuarios autorizados puedan consultar esta presentación desde computadores personales conectados a la red y desde equipos celulares.
+
+## Plataforma de sitio Web
+Para el sitio web del MPV (Mínimo Producto Viable) utilizaremos inicialmente el marco Django. Las razones para esto es que es un marco que trae incluidas las características que requerimos para presentar una solución de manera rápida. En especial, se valora la autorización de usuarios.
+
+Se elaborará un proyecto se4_presentacion_01 con el marco Django que incluya lo siguiente:
+
+1. Autenticación de usuarios, que solo permita tener acceso a ciertas páginas.
+2. Una barra de navegación que muestre los reconectadores 1, 2, 3 y 4 (RC1, RC2, RC3 y RC4) y en el cuerpo de la respectiva página del reconectador se muestre en tablas inicialmente, las variables de voltaje, corriente, potencia, factor de potencia y estado.
+3. Desde el principio esta información se manejará en una base de datos robusta, de código abierto, que puede ser SQL o Postgres.
+4. De aquí en adelante todos los desarrollos se harán siguiendo las prácticas recomendadas de Integración contínua (CI) y Entrega Continua (CD). Esto significa que se tratarán de seguir los siguientes pasos:
+   
+
 
 [Volver a página Home.](https://github.com/EricJDavila/se4/wiki/Home)  
