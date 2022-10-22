@@ -41,7 +41,11 @@ Se elaborará un proyecto se4_presentacion_01 con el marco Django que incluya lo
 ### 1.2.1. Configuración inicial del ambiente de desarrollo
 1. Se crea el repositorio se4 en Github. tener en cuenta crear README.md, LICENCE y .gitignore.
 2. Se hace "clone" con Github para computador personal, de este repositorio abriendolo con el computador local.
-3. Se abre la carpeta "se4" con VS Code. Se guarda cómo área de trabajo.     
+3. Se abre la carpeta "se4" con VS Code. Se guarda cómo área de trabajo.
+4. Se crean cuatro caroetas para alojar los respectivos proyectos: se4_adquisicion, se4_transmision, se4_analisis y se4_presentacion.
 
+### 1.2.2. Creación del proyecto inicial con Django en la carpeta se4_presentacion.     
+Este desarrollo se basa en el libro [Learn Docker in a Month of Lunches](https://learning.oreilly.com/library/view/learn-docker-in/9781617297052/)
+de [Elton Stoneman](https://learning.oreilly.com/search/?query=author%3A%22Elton%20Stoneman%22&sort=relevance&highlight=true).
 
 [Volver a página Home.](https://github.com/EricJDavila/se4/wiki/Home)  
