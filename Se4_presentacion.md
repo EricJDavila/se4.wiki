@@ -47,9 +47,6 @@ Se elaborará un proyecto se4_presentacion_01 con el marco Django que incluya lo
 ### 1.2.2. Creación del proyecto inicial con Django en la carpeta se4_presentacion.     
 Este desarrollo se basa en el libro [Django for Professionals: Production websites with Python & Django](https://www.amazon.com/gp/product/B08FNLQHGN?ref_=dbs_p_pwh_rwt_anx_cl_2&storeType=ebooks), edición Kindle de [William S. Vincent](https://www.amazon.com/William-S-Vincent/e/B07B38Y8SG/ref=dp_byline_cont_ebooks_1), que fue comprado en 20221022. 
 
-También se basa en [Django for Beginners. Build websites with Python & Django](http://leanpub.com/djangoforbeginners) de William S. Vincent, con versión de Dajngo 3.1. (2020). 
-
-El libro lo tengo en formato PDF en H:\Mi unidad\02_DesarrolloEsei\ProgramacionPython\15_Django.   
-
+También se basa en [Django for Beginners. Build websites with Python & Django](http://leanpub.com/djangoforbeginners) de William S. Vincent, con versión de Dajngo 3.1. (2020). Este libro lo tengo en formato PDF en H:\Mi unidad\02_DesarrolloEsei\ProgramacionPython\15_Django. 
 
 [Volver a página Home.](https://github.com/EricJDavila/se4/wiki/Home)  
