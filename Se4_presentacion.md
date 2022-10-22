@@ -1,4 +1,4 @@
-# Introducción
+# 1. Introducción
 
 Esta es la página inicial del proyecto se4_presentacion.
 
@@ -8,7 +8,7 @@ También se incluirá en la presentación los resultados de los análisis de est
 
 Se pretende que los usuarios autorizados puedan consultar esta presentación desde computadores personales conectados a la red y desde equipos celulares.
 
-## Plataforma de sitio Web
+## 1.1. Plataformas y marco de sitio Web
 Para el sitio web del MPV (Mínimo Producto Viable) utilizaremos inicialmente el marco Django. Las razones para esto es que es un marco que trae incluidas las características que requerimos para presentar una solución de manera rápida. En especial, se valora la autorización de usuarios.
 
 Se elaborará un proyecto se4_presentacion_01 con el marco Django que incluya lo siguiente:
@@ -19,15 +19,24 @@ Se elaborará un proyecto se4_presentacion_01 con el marco Django que incluya lo
 4. De aquí en adelante todos los desarrollos se harán siguiendo las prácticas recomendadas de Integración contínua (CI) y Entrega Continua (CD). Esto significa que se tratarán de seguir los siguientes pasos:
 
 4.1. Se realizará el desarrollo del sitio web con el marco (framework) Django en el computador personal local, utilizando el editor Visual Studio Code.
+
 4.2. Se subirá el código a Github.
+
 4.3. El proyecto debe correr primero localmente.
+
 4.4. Luego correrá en Docker para computador de escritorio.
+
 4.5. Se utilizará un servicio de pruebas (test).
+
 4.5. Se registrará la aplicación en GitLabs de Docker.
+
 4.6. Se correrá la aplicación en Playground with Docker.
+
 4.7. Se correrá scan para ver las advertencias de seguridad.
+
 4.8. Se subirá la aplicación a Azure con mi cuenta de Partner.
 
+## 1.2. Creación de se4_presentacion_01, Django en ambiente local y en Github, con VS Code
    
 
 
