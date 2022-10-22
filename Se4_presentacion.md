@@ -40,7 +40,8 @@ Se elaborará un proyecto se4_presentacion_01 con el marco Django que incluya lo
 
 ### 1.2.1. Configuración inicial del ambiente de desarrollo
 1. Se crea el repositorio se4 en Github. tener en cuenta crear README.md, LICENCE y .gitignore.
-2. Se hace "clone" con Github para computador personal, de este repositorio abriendolo con el computador local.    
+2. Se hace "clone" con Github para computador personal, de este repositorio abriendolo con el computador local.
+3. Se abre la carpeta con VS Code. Se guarda cómo área de trabajo.     
 
 
 [Volver a página Home.](https://github.com/EricJDavila/se4/wiki/Home)  
