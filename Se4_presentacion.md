@@ -45,7 +45,9 @@ Se elaborará un proyecto se4_presentacion_01 con el marco Django que incluya lo
 4. Se crean cuatro caroetas para alojar los respectivos proyectos: se4_adquisicion, se4_transmision, se4_analisis y se4_presentacion.
 
 ### 1.2.2. Creación del proyecto inicial con Django en la carpeta se4_presentacion.     
-Este desarrollo se basa en el libro [Django for Beginners. Build websites with Python & Django](http://leanpub.com/djangoforbeginners) de William S. Vincent, con versión de Dajngo 3.1. (2020). El libro lo tengo en formato PDF en H:\Mi unidad\02_DesarrolloEsei\ProgramacionPython\15_Django.   
+Este desarrollo se basa en el libro [Django for Beginners. Build websites with Python & Django](http://leanpub.com/djangoforbeginners) de William S. Vincent, con versión de Dajngo 3.1. (2020). 
+
+El libro lo tengo en formato PDF en H:\Mi unidad\02_DesarrolloEsei\ProgramacionPython\15_Django.   
 
 
 [Volver a página Home.](https://github.com/EricJDavila/se4/wiki/Home)  
