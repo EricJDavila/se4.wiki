@@ -33,12 +33,9 @@ El compando que hace que se escriba "Hello from Docker!" en la pantalla realiza:
 
 Para generar este mensaje, Docker siguió los siguientes pasos:
  1. El cliente de Docker se comunicó con el demonio de Docker.
- 2. El demonio Docker extrajo la imagen "hola mundo" del Docker Hub.
-    (amd64)
- 3. El demonio Docker creó un nuevo contenedor a partir de esa imagen que ejecuta el
-    ejecutable que produce la salida que está leyendo actualmente.
- 4. El demonio de Docker transmitió esa salida al cliente de Docker, que la envió
-    a tu terminal. 
+ 2. El demonio Docker extrajo la imagen "hola mundo" del Docker Hub (amd64).
+ 3. El demonio Docker creó un nuevo contenedor a partir de esa imagen que ejecuta el ejecutable que produce la salida que está leyendo actualmente.
+ 4. El demonio de Docker transmitió esa salida al cliente de Docker, que la envió a tu terminal. 
 
 
 
