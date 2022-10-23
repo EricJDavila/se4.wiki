@@ -19,8 +19,7 @@ Se puede instalar [Docker para Windows](https://docs.docker.com/desktop/install/
 Se puede confirmar que Dockere está correctamente instalado con:
 
 `docker --version
-
-> Docker version 20.10.20, build 9fdeb9c`
+Docker version 20.10.20, build 9fdeb9c`
 
 
 
