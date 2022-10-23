@@ -16,5 +16,9 @@ Los contenedores Linux van un paso más adelante y aislan todo el sistema operat
 ## Instalando Docker
 Se puede instalar [Docker para Windows](https://docs.docker.com/desktop/install/windows-install/). Se asigna un usuario. Mi usuario asignado es **edavila58**.
 
+Se puede confirmar que Dockere está correctamente instalado con:
+`docker --version
+Docker version 20.10.20, build 9fdeb9c`
+
 
 
