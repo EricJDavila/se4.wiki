@@ -13,7 +13,7 @@ La distinción importante entre _ambiente virtual_ y _contenedores Docker_ es qu
 
 Los contenedores Linux van un paso más adelante y aislan todo el sistema operativo, no aislan solamente las partes de Python. En otras palabras, se instalará dentro de cada contenedor Docker el mismo Python, como también instalamos y corremos una base de datos a nivel de producción.
 
-## Instalando Docker
+### 2.2.1. Instalando Docker
 Se puede instalar [Docker para Windows](https://docs.docker.com/desktop/install/windows-install/). Se asigna un usuario. Mi usuario asignado es **edavila58**.
 
 Se puede confirmar que Dockere está correctamente instalado con:
@@ -23,6 +23,13 @@ $ docker --version
 
 Docker version 20.10.20, build 9fdeb9c
 ```
+### 2.2.2. El Hola mundo de Docker
+Docker viene con su propia imagen "Hello, World" que es una ayuda para su primeros pasos. Cuando se corre el comando `docker run hello-world` se descargará la imagen del sitio oficial de Docker y se correrá dentro del contenedor.  
+
+```
+$ docker run hello-world
+```
+
 
 
 
