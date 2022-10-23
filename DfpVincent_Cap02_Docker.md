@@ -4,3 +4,10 @@ Se seguirá el procedimiento para usar a Docker como el ambiente virtual para re
 ## 2.1. Qué es Docker?
 Docker es _una forma de aislar_ un sistema operativo completo via contenedores virtuales, los cuales son como un tipo de **virtualización**.
 
+***Docker es una forma de implementar contenedores Linux!***
+
+## 2.2. Ambientes virtuales Vs. Contenedores
+Los ambientes virtuales son una forma de aislar los paquetes de Python. Se puede usar un ambiente virtual con **venv** de la librería estándar de Python para instalar a Django en el computador.
+
+
+
