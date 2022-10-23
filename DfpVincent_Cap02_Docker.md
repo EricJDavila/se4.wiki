@@ -69,7 +69,7 @@ Los tres comandos son los siguientes:
  
 ```
  
-
+Con esto se puede ver corriendo el servidor web en la dirección `localhost:8000`.
 
 
  
