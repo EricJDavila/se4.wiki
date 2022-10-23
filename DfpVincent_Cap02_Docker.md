@@ -46,5 +46,12 @@ En Windows se debe establecer una _Política de Ejecución_ (_Execution Policy_)
 
 Una vez creado, el ambiente se debe _activar_ con el comando `.venv\Scripts\Activate.ps1`.
 
+Con esto el sistema responde:
+
+```
+(.venv) PS C:\github\django_pro\code\ch2-hello>
+```
+Lo anterior indica que estamos en el ambiente virtual _.venv_.
+
  
 
