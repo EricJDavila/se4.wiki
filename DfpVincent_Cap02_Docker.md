@@ -40,3 +40,5 @@ Para generar este mensaje, Docker siguió los siguientes pasos:
 ## 2.3. Instala Django
 Dentro del directorio "C:\github\django_pro" creamos el directorio "code" y dentro de este creamos el directorio "cha2-hello". Para crear los directorios usamos el comando `mkdir code`.
 
+Para crear un ambiente virtual dentro del directorio "ch2-hello" usamos el comando `python -m venv .venv`.
+
