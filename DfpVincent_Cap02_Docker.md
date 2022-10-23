@@ -42,5 +42,9 @@ Dentro del directorio "C:\github\django_pro" creamos el directorio "code" y dent
 
 Para crear un ambiente virtual dentro del directorio "ch2-hello" usamos el comando `python -m venv .venv`.
 
-En Windows se debe establecer una _Política de Ejecución_ (_Execution Policy_) para habilitar la corrida de los scripts. Esta es una precaución de seguridad. [La documentación de Python](https://docs.python.org/3/library/venv.html) recomienda permitir la corrida de los scripts solamente por el `Current User`, lo cual es lo que haremos. 
+En Windows se debe establecer una _Política de Ejecución_ (_Execution Policy_) para habilitar la corrida de los scripts. Esta es una precaución de seguridad. [La documentación de Python](https://docs.python.org/3/library/venv.html) recomienda permitir la corrida de los scripts solamente por el `Current User`, lo cual es lo que haremos.
+
+Una vez creado, el ambiente se debe _activar_.
+
+ 
 
