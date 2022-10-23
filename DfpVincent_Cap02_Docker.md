@@ -56,7 +56,19 @@ Lo anterior indica que estamos en el ambiente virtual _.venv_.
 Ahora dentro del ambiente virtual instalamos el marco (framework) de Django con el comando `python -m pip install django~=4.2.1`.
 
 ## 2.3.1. El programa "Hello, World" de Django
-Ahora podemos usar el comando `start_project` para crear un nuevo proyecto Django llamado `django_project` agregando 
+Ahora podemos usar el comando `start_project` para crear un nuevo proyecto Django llamado `django_project`, agregando un punto, `.`, al final del comando. Esto es opcional, pero muchos desarrolladores de Django lo hacen. Sin el punto en el comando, Django agrega un directorio adicional al proyecto; con el punto no se agrega este directorio.
+
+Ahora, podemos usar el comando `migrate` para inicializar la base de datos y arrancar el servidor web local con el comando `runserver`.
+
+Los tres comandos son los siguientes:
+
+```
+(.venv) $ django-admin startproject django_project .
+(.venv) $ python manage.py migrate
+(.venv) $ python manage.py runserver
+ 
+```
+ 
 
 
 
