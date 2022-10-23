@@ -53,5 +53,11 @@ Con esto el sistema responde:
 ```
 Lo anterior indica que estamos en el ambiente virtual _.venv_.
 
+Ahora dentro del ambiente virtual instalamos el marco (framework) de Django con el comando `python -m pip install django~=4.2.1`.
+
+## 2.3.1. El programa "Hello, World" de Django
+
+
+
  
 
