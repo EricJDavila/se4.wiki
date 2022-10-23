@@ -37,5 +37,6 @@ Para generar este mensaje, Docker siguió los siguientes pasos:
  3. El demonio Docker creó un nuevo contenedor a partir de esa imagen que ejecuta el ejecutable que produce la salida que está leyendo actualmente.
  4. El demonio de Docker transmitió esa salida al cliente de Docker, que la envió a tu terminal. 
 
-
+## 2.3. Instala Django
+Dentro del directorio "C:\github\django_pro" creamos el directorio "code" y dentro de este creamos el directorio "cha2-hello". Para crear los directorios usamos el comando `mkdir code`.
 
