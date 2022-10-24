@@ -258,7 +258,21 @@ services:
     volumes:
       - .:/code
 ```
-  
+
+1. En la línea de arriba se establece la versión más reciente de Docker Compose, la cual es 3.9.
+2. Entonces, se especifican los servicios o contenedores que queremos tener corriendo dentro de nuestro host Docker.
+3. Es posible tener varios servicios corriendo, pero por ahora solo queremos tener corriendo uno para la web.
+4. Dentro de del servicio web ajustamos a build para que mire en el directorio actual para nuestro Dockerfile.
+5. Usaremos los puertos por defecto de Django, que son 8000.
+6. A continuación ejecutamos el comando para correr el servidor web local.
+7. Por último, los `volumes` montan automáticamente los sincronismos entre los archivos del sistema de Docker y los archivos del sistema de nuestro computador local.
+
+El paso final consiste en correr nuestro contenedor Docker usando el comando:
+
+```
+docker-compose up
+```
+      
                      
     
 
