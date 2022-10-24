@@ -206,9 +206,9 @@ El archivo `Dockerfile`es leído de arriba a abajo cuando se crea una imagen.
 
 1. La primera instrucción es un comando `FROM`que le indica a Docker la imagen base que vamos a usar en nuestra aplicación.
 
-2. Las imágenes Docker se pueden heredar de otras imágenes, así que en vez de crear nuestra propia imagen base, se usará una imagen oficial de Python, que ya tiene todas las herramientas y paquetes que necesitamos para nuestra aplicación Django. En este caso se usará la imagen `Python 3.10.4` con la variante `slim`, que no contiene todos los paquetes comunes contenidos en la variante con etiqueta por defecto (`default tag`). La etiqueta `bullseye` se refiere al último lanzamiento estable de Linux Debian. Es buena idea establecer esto explícitamente para minimizar el la potencial ruptura que puede existir cuando hay nuevos lanzamientos de Debian.
+Las imágenes Docker se pueden heredar de otras imágenes, así que en vez de crear nuestra propia imagen base, se usará una imagen oficial de Python, que ya tiene todas las herramientas y paquetes que necesitamos para nuestra aplicación Django. En este caso se usará la imagen `Python 3.10.4` con la variante `slim`, que no contiene todos los paquetes comunes contenidos en la variante con etiqueta por defecto (`default tag`). La etiqueta `bullseye` se refiere al último lanzamiento estable de Linux Debian. Es buena idea establecer esto explícitamente para minimizar el la potencial ruptura que puede existir cuando hay nuevos lanzamientos de Debian.
 
-3. Entonces usamos el comando `ENV`para ajustar tres variables de entorno.
+2. Entonces usamos el comando `ENV`para ajustar tres variables de entorno.
 
 * PIP_DISABLE_PIP_VERSION_CHECK 1. Deshabilita el chequeo automático de `pip`, cada vez que hay una actualización.
 
@@ -216,9 +216,9 @@ El archivo `Dockerfile`es leído de arriba a abajo cuando se crea una imagen.
 
 * ENV PYTHONUNBUFFERED 1. Asegura que la salida de nuestra consola no será almacenada (`buffered`) por Docker.
 
-4. El comando WORKDIR es usado para establecer el directorio de trabajo cuando estén corriendo el resto de nuestros comandos. Esta instrucción le dice a Docker que use esta ruta como la localización por defecto para todos los subsecuentes comandos. Como resultado de esto, podemos usar rutas relativas basadas en el directorio de trabajo, en vez de escribir cada vez la ruta completa del archivo. En nuestro caso el directorio de trabajo es `/code` pero frecuentemente esta ruta es mucho más larga y puede ser algo como `/usr/src/app` o variaciones similares dependiendo de las necsidades específicas del proyecto.
+3. El comando WORKDIR es usado para establecer el directorio de trabajo cuando estén corriendo el resto de nuestros comandos. Esta instrucción le dice a Docker que use esta ruta como la localización por defecto para todos los subsecuentes comandos. Como resultado de esto, podemos usar rutas relativas basadas en el directorio de trabajo, en vez de escribir cada vez la ruta completa del archivo. En nuestro caso el directorio de trabajo es `/code` pero frecuentemente esta ruta es mucho más larga y puede ser algo como `/usr/src/app` o variaciones similares dependiendo de las necsidades específicas del proyecto.
 
-5. El próximo paso es instalar nuestras dependencias con `pip` y el archivo `requirements.txt` que ya creamos previamente.       
+4. El próximo paso es instalar nuestras dependencias con `pip` y el archivo `requirements.txt` que ya creamos previamente.       
     
 
    
