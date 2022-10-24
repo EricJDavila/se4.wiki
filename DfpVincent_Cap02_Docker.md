@@ -168,5 +168,10 @@ Se sale del ambiente virtual, ya que no se requiere para los procedmientos que s
 ```
 (.venv) $ deactivate
 ```
+#### 2.3.2.8. Imagen Docker
+Una _imagen Docker_ es una plantilla que describe cómo crear un _contenedor Docker_. La _imagen_ son las instrucciones, los planos; mientras que el _contenedor_ es la construcción real, la instacia que está corriendo, a partir de la imagen.
+
+Una _imagen_ es similar al plano o conjunto de planos que se requieren para construir un apartamento, mientras que el _contenedor_ es el apartamento totalmente construido. 
+
 
   
