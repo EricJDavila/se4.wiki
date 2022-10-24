@@ -219,7 +219,14 @@ El archivo `Dockerfile`es leído de arriba a abajo cuando se crea una imagen.
 4. El próximo paso es instalar nuestras dependencias con `pip` y el archivo `requirements.txt` que ya creamos previamente. El comando `COPY` toma dos parámetros: el primer parámetro le indica a Docker los archivos que se copiarán dentro de la imagen y el segundo parámetro le indica a Docker la localización donde los archivos serán copiados. En este caso, estamos copiando el archivo `requirements.txt` existente, de nuestro computador local en el directorio de trabajo actual, lo cual es representado por `..`
 Una vez el archivo `requirements.txt`está dentro de la imagen, podemos usar nuestro último comando, `RUN` para executar `pip install`. Este comando trabaja exactamente lo mismo como si estuviera corriendo `pip install` localmente en nuestra máquina, pero esta vez los módulos están instalados dentro de la imagen. La bandera `-r` le dice a `pip` que abra un archivo `requirements.txt` y que instale su contenido. Si no incluímos la bandera `-r`, `pip` debería intentar y fallar en instalar el contenido de `requirements.txt` ya que este archivo en sí mismo no es un paquete de Python. En este momento tenemos una nueva imagen basada en la variante de Python 3.10.4 `slim_bullseye`, en la cual hemos instalado nuestras dependencias.
 
-5. El paso final es copiar todos los archivos que están en _nuestro directorio_ dentro del _directorio de trabajo de la imagen_. Podemos hacer esto usando el comando `COPY`. Recuerde que el toma dos parámetros, de forma que copiamos el directorio actual en nuestro sistema de archivo (`filesystem`), `(.)` en el directorio de trabajo de la imagen `(.)`.               
+5. El paso final es copiar todos los archivos que están en _nuestro directorio_ dentro del _directorio de trabajo de la imagen_. Podemos hacer esto usando el comando `COPY`. Recuerde que el toma dos parámetros, de forma que copiamos el directorio actual en nuestro sistema de archivo (`filesystem`), `(.)` en el directorio de trabajo de la imagen `(.)`.
+
+#### 2.3.2.9. .dockerignore
+Un archivo `.dockerfile` es una forma de práctica recomendada para especificar ciertos archivos que no se deberían incluir en la imagen Docker. Esto puede ayudar a reducir el tamaño total de la imagen y mejorar la seguridad, al mantener ciertas cosas que se consideran secretas, fuera de Docker. Por el momento podemos ignorar de manera segura:
+
+* El entorno local virtual (`.venv`).
+* Nuestro futuro directorio `.git` y el archivo `.gitignore`.
+                    
     
 
    
