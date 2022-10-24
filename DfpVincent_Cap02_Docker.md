@@ -184,22 +184,22 @@ Para ello, se crea un nuevo archivo llamado `Dockerfile` en la carpeta de `cha2-
 
 ```
 # En Dockerfile
-# Hala la imagen base
+# 1. Hala la imagen base
 FROM python:3.10.4-slim-bullseye
 
-# Ajusta las variables del entorno
+# 2. Ajusta las variables del entorno
 ENV PIP_DISABLE_PIP_VERSION_CHECK 1
 ENV PYTHONDOWNWRITEBYTECODE 1
 ENV PYTHONUNBUFFERED 1
 
-# Ajusta el directorio de trabajo
+# 3. Ajusta el directorio de trabajo
 WORKDIR / code
 
-# Instale dependencias
+# 4. Instale dependencias
 COPY ./requirements.txt .
 RUN pip install -r requirements.txt
 
-# Copia el proyecto
+# 5. Copia el proyecto
 COPY . .
 ```
 El archivo `Dockerfile`es leído de arriba a abajo cuando se crea una imagen. 
