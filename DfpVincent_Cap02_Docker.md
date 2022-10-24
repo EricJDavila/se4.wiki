@@ -319,6 +319,17 @@ git add .
 git commit -m 'ch2-hello'
 ```
 
+## 2.5. Conclusión
+Docker es un ambiente autocontenido que incluye todo lo que se necesita para desarrollar localmente: servidores web, bases de datos y mucho más si usted quiere. El patrón que se sigue siempre será el mismo cuando se usa Django:
+
+* Cree un nuevo ambiente virtual e instale Django.
+* Cree un nuevo proyecto Django dentro de él.
+* Escriba un `Dockerfile` y construya la imagen inicial.
+* Escriba un archivo `docker-compose.yml`y corra el contenedor con  el comando `docker-compose up`.
+
+Nosotros construiremos varios proyectos Django con Docker de forma que este flujo tendrá más sentido adelante, pero esto es todo lo que hay que hacer.
+
+En el próximo capítulo crearemos un nuevo proyecto usando Docker y PostgreSQL como nuestra base de datos en un contenedor separado.   
   
    
 
