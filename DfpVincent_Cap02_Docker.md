@@ -236,7 +236,7 @@ Sin embargo se debe confirmar que para esta aplicación se usará el contexto po
 ```
 $ docker context use default
 ```
-Luego se ejecuta la instrucción:
+Luego, se ejecuta la instrucción:
 
 ```
 $ docker build .
