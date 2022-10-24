@@ -140,7 +140,11 @@ Si se refresca el sitio web http://localhost:8000/ se verá la salida con este m
 
 El último paso es crear un archivo `requirements.txt` que contenga un registro de todos los paquetes Python actualmente instalados en nuestro ambiente virtual.
 
-El comando `pip freeze` sacará el contenido de su ambiente virtual actual y mediante el uso del operador `>` podemos hacer todo esto en un solo paso: saca el contenido de los paquetes Python en un nuevo archivo llamado `requirements.txt`.     
+El comando `pip freeze` sacará el contenido de su ambiente virtual actual y mediante el uso del operador `>` podemos hacer todo esto en un solo paso: saca el contenido de los paquetes Python en un nuevo archivo llamado `requirements.txt`.
 
+```
+(.venv) $ pip freeze > requirements.txt 
+```     
+Se crea un nuevo archivo `requirements.txt`. Este archivo contiene los paquetes de `Django`, como también los paquetes `asgiref`y `sqlsparse` los cuales son incluidos automáticamente cuando se isntala `Django`.
 
   
