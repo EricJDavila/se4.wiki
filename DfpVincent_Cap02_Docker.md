@@ -292,7 +292,7 @@ Los contenedores Docker toman mucha memoria, así que es buena idea pararlos cua
 Se deben tener en cuenta los aspectos de seguridad de Docker, como lo que se explica en `rootless mode`.     
 
 ## 2.4. Git
-Git es el sistema de control de cambios de escogencia en estos días y será la que se utilizará en este libro.
+Git es el sistema de control de cambios de escogencia en estos días y será el que se utilizará en este libro.
 
 Inicialice un nuevo repositorio con `git init` y corra `git status` para ver a cuáles archivos y directorios se les hará seguimiento.
 
