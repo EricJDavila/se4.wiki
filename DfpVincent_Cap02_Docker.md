@@ -79,6 +79,8 @@ Ahora se creará una simple página de inicio (home page). Para ello, se para el
 ```
 Django instala automáticamente un nuevo directorio de `pages` y otros varios archivos.
 
-Pero a pesar que la `app` ya ha sido creada, el proyecto `django_project` aún no la reconoce hasta que la agreguemos a la configuración en `INSTALLED_APPS` en el archivo `django_project/settings.py`.  
+Pero a pesar que la `app` ya ha sido creada, el proyecto `django_project` aún no la reconoce hasta que la agreguemos a la configuración en `INSTALLED_APPS` dentro del archivo `django_project/settings.py`.
+
+Django carga las apps de arriba a abajo, de manera que es buena práctica agregar las nuevas apps abajo, ya que la construcción de las nuevas apps se pueden soportar en otras apps como `admin`, `auth` y todo el resto que aparece por defecto.   
  
 
