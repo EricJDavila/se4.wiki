@@ -81,7 +81,7 @@ Django instala automáticamente un nuevo directorio de `pages` y otros varios ar
 
 Pero a pesar que la `app` ya ha sido creada, el proyecto `django_project` aún no la reconoce hasta que la agreguemos a la configuración en `INSTALLED_APPS` dentro del archivo `django_project/settings.py`.
 
-Django carga las apps de arriba a abajo, de manera que es buena práctica agregar las nuevas apps abajo, ya que la construcción de las nuevas apps se pueden soportar en las otras apps como `admin`, `auth` y todo el resto que aparece por defecto.   
+Django carga las apps de arriba a abajo, de manera que es buena práctica agregar las nuevas apps abajo, ya que la construcción de las nuevas apps se pueden soportar en las otras apps como `admin`, `auth` y todas las demás que aparecen por defecto.   
  
 ```
 INSTALLED_APPS = [
