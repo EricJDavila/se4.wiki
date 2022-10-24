@@ -216,7 +216,9 @@ El archivo `Dockerfile`es leído de arriba a abajo cuando se crea una imagen.
 
 * ENV PYTHONUNBUFFERED 1. Asegura que la salida de nuestra consola no será almacenada (`buffered`) por Docker.
 
-4.    
+4. El comando WORKDIR es usado para establecer el directorio de trabajo cuando estén corriendo el resto de nuestros comandos. Esta instrucción le dice a Docker que use esta ruta como la localización por defecto para todos los subsecuentes comandos. Como resultado de esto, podemos usar rutas relativas basadas en el directorio de trabajo, en vez de escribir cada vez la ruta completa del archivo. En nuestro caso el directorio de trabajo es `/code` pero frecuentemente esta ruta es mucho más larga y puede ser algo como `/usr/src/app` o variaciones similares dependiendo de las necsidades específicas del proyecto.
+
+5. El próximo paso es instalar nuestras dependencias con `pip` y el archivo `requirements.txt` que ya creamos previamente.       
     
 
    
