@@ -147,4 +147,12 @@ El comando `pip freeze` sacará el contenido de su ambiente virtual actual y med
 ```     
 Se crea un nuevo archivo `requirements.txt`. Este archivo contiene los paquetes de `Django`, como también los paquetes `asgiref`y `sqlsparse`, los cuales son incluidos automáticamente cuando se instala `Django`.
 
+```
+# En requirements.txt
+asgiref==3.5.2
+Django==4.1.2
+sqlparse==0.4.3
+tzdata==2022.5
+```
+
   
