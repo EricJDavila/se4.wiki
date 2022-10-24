@@ -118,6 +118,17 @@ def home_page_view(request):
 ```
 Ahora lo que sigue es crear un archivo `urls.py` dentro de la carpeta de la aplicación `pages` y enlazarla con `home_page_view`. En el nuevo archivo `pages/urls.py` importe `path`en la línea superior, agregue la `home_page_view`, y establezca su ruta a la cadena vacía "".
 
-Note que también se provee un nombre opcional, home, para esta ruta, lo cual es una mejor práctica.  
+Note que también se provee un nombre opcional, home, para esta ruta, lo cual es una mejor práctica.
+
+```
+# En pages/urls.py
+from django.urls import path
+from .views import home_page_view
+
+urlpatterns = [
+    path("", home_page_view, name="home")
+]
+```
+
 
   
