@@ -134,7 +134,13 @@ El flujo completo de nuestra página Django es el siguiente:
 1. Cuando un usuario va a la homepage, inicialmente será enrutado a `django_project/urls.py`.
 2. Luego desde ahí, es enrutado a `pages/urls.py`.
 3. Finalmente sigue hacia `home_page_view`.
-4. Con esto se retorna la cadena "Hola, mundo de niños!".  
+4. Con esto se retorna la cadena "Hola, mundo de niños!".
+
+Si se refresca el sitio web http://localhost:8000/ se verá la salida con este mensaje.
+
+El último paso es crear un archivo `requirements.txt` que contenga un registro de todos los paquetes Python actualmente instalados en nuestro ambiente virtual.
+
+El comando `pip freeze` sacará el contenido de su ambiente virtual actual y mediante el uso del operador `>` podemos hacer todo esto en un solo paso: saca el contenido de los paquetes Python en un nuevo archivo llamado `requirements.txt`.     
 
 
   
