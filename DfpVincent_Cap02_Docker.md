@@ -77,6 +77,8 @@ Ahora se creará una simple página de inicio (home page). Para ello, se para el
 ```
 (.venv) $ python manage.py startapp pages
 ```
+Django instala automáticamente un nuevo directorio de `pages` y otros varios archivos.
 
+Pero a pesar que la `app` ya ha sido creada, el proyecto `django_project` aún no la reconoce hasta que la agreguemos a la configuración en `INSTALLED_APPS` en el archivo `django_project/settings.py`.  
  
 
