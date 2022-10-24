@@ -72,6 +72,8 @@ Los tres comandos son los siguientes:
 Con esto se puede ver corriendo el servidor web en la dirección `localhost:8000`.
 
 ### 2.3.2. Páginas App
+
+#### 2.3.2.1. Creación de la aplicación pages
 Ahora se creará una simple página de inicio (home page). Para ello, se para el servidor local con `Control + C` y se usa el comando `startapp` agregando el nombre de la página deseado.
 
 ```
@@ -79,6 +81,7 @@ Ahora se creará una simple página de inicio (home page). Para ello, se para el
 ```
 Django instala automáticamente un nuevo directorio de `pages` y otros varios archivos.
 
+#### 2.3.2.2. Ajuste de aplicaciones instaladas
 Pero a pesar que la `app` ya ha sido creada, el proyecto `django_project` aún no la reconoce hasta que la agreguemos a la configuración en `INSTALLED_APPS` dentro del archivo `django_project/settings.py`.
 
 Django carga las apps de arriba a abajo, de manera que es buena práctica agregar las nuevas apps abajo, ya que la construcción de las nuevas apps se pueden soportar en las otras apps como `admin`, `auth` y todas las demás que aparecen por defecto.   
@@ -95,7 +98,7 @@ INSTALLED_APPS = [
     'pages.apps.PagesConfig', 
 ]
 ```
-
+#### 2.3.2.3. Ajuste de ruta URL
 Ahora, debemos establecer la ruta URL para la `pages app` en el archivo `django_project/urls.py`. Ya que queremos que nuestro mensaje aparezca en la homepage, usaremos la cadena vacia "". No se debe olvidar agregar la importación de `include` en la segunda línea.
 
 ```
@@ -107,6 +110,8 @@ urlpatterns = [
     path("", include("pages.urls")), #Redirige a "pages.urls".
 ]
 ```
+
+#### 2.3.2.4. Mensaje de salida de página Home
 En vez de establecer una plantilla para la vista, por ahora solo escribiremos un mensaje fijo (hardcore) en nuestra capa de vista en `pages/views.py`, la cual escribe en la salida "Hola, mundo de niños!".
 
 ```
@@ -129,6 +134,7 @@ urlpatterns = [
     path("", home_page_view, name="home")
 ]
 ```
+#### 2.3.2.5. El flujo compleo de la aplicación
 El flujo completo de nuestra página Django es el siguiente:
 
 1. Cuando un usuario va a la homepage, inicialmente será enrutado a `django_project/urls.py`.
@@ -138,6 +144,7 @@ El flujo completo de nuestra página Django es el siguiente:
 
 Si se refresca el sitio web http://localhost:8000/ se verá la salida con este mensaje.
 
+#### 2.3.2.6. Creación del archivo de requerimientos
 El último paso es crear un archivo `requirements.txt` que contenga un registro de todos los paquetes Python actualmente instalados en nuestro ambiente virtual.
 
 El comando `pip freeze` sacará el contenido de su ambiente virtual actual y mediante el uso del operador `>` podemos hacer todo esto en un solo paso: saca el contenido de los paquetes Python en un nuevo archivo llamado `requirements.txt`.
