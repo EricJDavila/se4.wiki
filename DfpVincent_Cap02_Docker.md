@@ -232,9 +232,14 @@ Se crea un nuevo archivo `.dockerignore` en el directorio base, cerca al archivo
 #### 2.3.2.10. Creación de la imagen Docker
 Ahora, ya tenemos las instrucciones completas para crear nuestra imagen personalizada , pero aún no la hemos construído. El comando para hacer esto es `docker build . `, indicando que el `Dockerfile` está en el actual directorio.
 
-Para esta aplicación se usara el contexto por defecto de Docker, para ello se ejecuta la instrucción:
+Sin embargo se debe confirmar que para esta aplicación se usará el contexto por defecto de Docker, para ello se ejecuta la instrucción:
 ```
 $ docker context use default
+```
+Luego se ejecuta la instrucción:
+
+```
+$ docker build .
 ```
                      
     
