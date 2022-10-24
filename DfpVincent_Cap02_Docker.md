@@ -129,6 +129,12 @@ urlpatterns = [
     path("", home_page_view, name="home")
 ]
 ```
+El flujo completo de nuestra página Django es el siguiente:
+
+1. Cuando un usuario va a la homepage, inicialmente será enrutado a `django_project/urls.py`.
+2. Luego desde ahí, es enrutado a `pages/urls.py`.
+3. Finalmente sigue hacia `home_page_view`.
+4. Con esto se retorna la cadena "Hola, mundo de niños!".  
 
 
   
