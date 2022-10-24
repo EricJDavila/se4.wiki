@@ -228,7 +228,15 @@ Un archivo `.dockerfile` es una forma de práctica recomendada para especificar 
 * Nuestro futuro directorio `.git` y el archivo `.gitignore`.
 
 Se crea un nuevo archivo `.dockerignore` en el directorio base, cerca al archivo existente `manage.py`.  
-                    
+
+#### 2.3.2.10. Creación de la imagen Docker
+Ahora, ya tenemos las instrucciones completas para crear nuestra imagen personalizada , pero aún no la hemos construído. El comando para hacer esto es `docker build . `, indicando que el `Dockerfile` está en el actual directorio.
+
+Para esta aplicación se usara el contexto por defecto de Docker, para ello se ejecuta la instrucción:
+```
+$ docker context use default
+```
+                     
     
 
    
