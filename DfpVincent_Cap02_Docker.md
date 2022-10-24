@@ -272,10 +272,10 @@ El paso final consiste en correr nuestro contenedor Docker usando el comando:
 ```
 docker-compose up
 ```
-En `localhost:8000` aparece el mismo mensaj; "Hola mundo de niños!", pero ahora la aplicación:
+En `localhost:8000` aparece el mismo mensaje: "Hola mundo de niños!", pero ahora la aplicación:
 * Está corriendo desde un contenedor Docker y no desde un ambiente virtual.
-* No se ejecutó un comando `runserver`.
-* Todo el código que ahora existe en nuestro servidor Docker está corriendo dentro de un contenedor Docker autocontenido.      
+* No fue necsario ejecutar un comando `runserver`.
+* Todo el código que ahora existe en nuestro servidor Docker, está corriendo dentro de un contenedor Docker autocontenido.      
                      
     
 
