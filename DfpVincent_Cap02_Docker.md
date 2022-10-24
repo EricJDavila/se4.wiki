@@ -276,9 +276,50 @@ En `localhost:8000` aparece el mismo mensaje: "Hola mundo de niños!", pero ahor
 * Está corriendo desde un contenedor Docker y no desde un ambiente virtual.
 * No fue necesario ejecutar un comando `runserver`.
 * Todo el código que ahora existe en nuestro servidor Docker, está corriendo dentro de un contenedor Docker autocontenido.      
-                     
-    
 
+Nosotros crearemos mputiples imágenes y contenedores Docker a través del curso de este libro y con práctica el flujo comenzará a tener más sentido:
+
+* Cree un Dockerfile con instrucciones de imagen personalizadas.
+* Agregue un archivo .dockerignore.
+* Construya (build) una imagen.
+* Cree un archivo docker_compose.yml.
+* Gire (spin up) los contenedores.                      
+
+Pare el contenedor actual que está corriendo con `Control + C` y adicionalmente ejecute `docker-compose down`.
+
+Los contenedores Docker toman mucha memoria, así que es buena idea pararlos cuando ya se han usado. Los contenedores no tienen estados, por esto es que usamos `volumes` para copiar nuestro código en archivos locales donde el puede ser salvado.
+
+Se deben tener en cuenta los aspectos de seguridad de Docker, como lo que se explica en `rootless mode`.     
+
+## 2.4. Git
+Git es el sistema de control de cambios de escogencia en estos días y será la que se utilizará en este libro.
+
+Inicialice un nuevo repositorio con `git init` y corra `git status` para ver a cuáles archivos y directorios se les hará seguimiento.
+
+Antes de hacer el primer compromiso (commit) es buena idea incluir un archivo `.gitignore` donde se incluyan varios directorios y archivos a los que no se les desea hacer seguimiento.
+
+```
+# En .gitignore.
+.venv
+__pycahe__/
+db.sqlite3
+ch2-hello.code-workspace
+```
+Si se corre:
+
+```
+git status
+```
+Se observa que no se le hace seguimiento a los archivos y directorios que se relacionaron en .gitignore.
+
+Ahora se crea el primer compromiso. 
+
+```
+git add .
+git commit -m 'ch2-hello'
+```
+
+  
    
 
 
