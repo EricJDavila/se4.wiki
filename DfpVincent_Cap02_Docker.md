@@ -94,7 +94,6 @@ INSTALLED_APPS = [
     #Local
     'pages.apps.PagesConfig', 
 ]
-
 ```
 
 Ahora, debemos establecer la ruta URL para la `pages app` en el archivo `django_project/urls.py`. Ya que queremos que nuestro mensaje aparezca en la homepage, usaremos la cadena vacia "". No se debe olvidar agregar la importación de `include` en la segunda línea.
@@ -107,8 +106,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path("", include("pages.urls")), #Redirige a "pages.urls".
 ]
-
 ```
-
+En vez de establecer una plantilla para la vista, por ahora solo escribiremos un mensaje fijo (hardcore) en nuestra capa de vista en `pages/views.py`, la cual escribe en la salida "Hola, mundo de niños!". 
 
   
