@@ -210,9 +210,11 @@ El archivo `Dockerfile`es leído de arriba a abajo cuando se crea una imagen.
 
 3. Entonces usamos el comando `ENV`para ajustar tres variables de entorno.
 
-PIP_DISABLE_PIP_VERSION_CHECK 1. Deshabilita el chequeo automático de `pip`, cada vez que hay una actualización.
-ENV PYTHONDOWNWRITEBYTECODE 1. Significa que Python no tratará de escribir archivos .pyc.
-ENV PYTHONUNBUFFERED 1. Asegura que la salida de nuestra consola no será almacenada (`buffered`) por Docker.
+* PIP_DISABLE_PIP_VERSION_CHECK 1. Deshabilita el chequeo automático de `pip`, cada vez que hay una actualización.
+
+* ENV PYTHONDOWNWRITEBYTECODE 1. Significa que Python no tratará de escribir archivos .pyc.
+
+* ENV PYTHONUNBUFFERED 1. Asegura que la salida de nuestra consola no será almacenada (`buffered`) por Docker.
 
 4.    
     
