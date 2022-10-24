@@ -241,6 +241,24 @@ Luego, se ejecuta la instrucción:
 ```
 $ docker build .
 ```
+#### 2.3.2.11. El archivo docker-compose.yml
+Nuestra imagen personalizada totalmente construida está ahora disponible para correr en un contenedor. Normalmente para correr el contenedor necesitamos una lista de instrucciones en un archivo llamado `docker-compose.yml`.
+
+Con su editor de texto cree un archivo `docker-compose.yml` en el directorio a nivel del proyecto, cerca al archivo `Dockerfile`. Este archivo contendrá el siguiente código:
+
+```
+# docker-compose.yml
+version: "3.9"
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    command: python manage.py runserver 0.0.0.0:8000
+    volumes:
+      - .:/code
+```
+  
                      
     
 
