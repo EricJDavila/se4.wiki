@@ -226,6 +226,8 @@ Un archivo `.dockerfile` es una forma de práctica recomendada para especificar 
 
 * El entorno local virtual (`.venv`).
 * Nuestro futuro directorio `.git` y el archivo `.gitignore`.
+
+Se crea un nuevo archivo `.dockerignore` en el directorio base, cerca al archivo existente `manage.py`.  
                     
     
 
