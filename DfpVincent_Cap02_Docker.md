@@ -200,7 +200,7 @@ COPY ./requirements.txt .
 RUN pip install -r requirements.txt
 
 # 5. Copia el proyecto
-COPY . .
+COPY ..
 ```
 El archivo `Dockerfile`es leído de arriba a abajo cuando se crea una imagen. 
 
