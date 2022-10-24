@@ -204,9 +204,7 @@ COPY . .
 ```
 El archivo `Dockerfile`es leído de arriba a abajo cuando se crea una imagen. 
 
-1. La primera instrucción es un comando `FROM`que le indica a Docker la imagen base que vamos a usar en nuestra aplicación.
-
-Las imágenes Docker se pueden heredar de otras imágenes, así que en vez de crear nuestra propia imagen base, se usará una imagen oficial de Python, que ya tiene todas las herramientas y paquetes que necesitamos para nuestra aplicación Django. En este caso se usará la imagen `Python 3.10.4` con la variante `slim`, que no contiene todos los paquetes comunes contenidos en la variante con etiqueta por defecto (`default tag`). La etiqueta `bullseye` se refiere al último lanzamiento estable de Linux Debian. Es buena idea establecer esto explícitamente para minimizar el la potencial ruptura que puede existir cuando hay nuevos lanzamientos de Debian.
+1. La primera instrucción es un comando `FROM`que le indica a Docker la imagen base que vamos a usar en nuestra aplicación. Las imágenes Docker se pueden heredar de otras imágenes, así que en vez de crear nuestra propia imagen base, se usará una imagen oficial de Python, que ya tiene todas las herramientas y paquetes que necesitamos para nuestra aplicación Django. En este caso se usará la imagen `Python 3.10.4` con la variante `slim`, que no contiene todos los paquetes comunes contenidos en la variante con etiqueta por defecto (`default tag`). La etiqueta `bullseye` se refiere al último lanzamiento estable de Linux Debian. Es buena idea establecer esto explícitamente para minimizar el la potencial ruptura que puede existir cuando hay nuevos lanzamientos de Debian.
 
 2. Entonces usamos el comando `ENV`para ajustar tres variables de entorno.
 
