@@ -162,4 +162,11 @@ sqlparse==0.4.3
 tzdata==2022.5
 ```
 
+#### 2.3.2.7. Salida del ambiente virtual y entrada al ambiente de Docker
+Se sale del ambiente virtual, ya que no se requiere para los procedmientos que siguen. Para ello, solo se requiere el comando `deactivate`.
+
+```
+(.venv) $ deactivate
+```
+
   
