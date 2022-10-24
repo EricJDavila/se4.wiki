@@ -171,7 +171,39 @@ Se sale del ambiente virtual, ya que no se requiere para los procedmientos que s
 #### 2.3.2.8. Imagen Docker
 Una _imagen Docker_ es una plantilla que describe cómo crear un _contenedor Docker_. La _imagen_ son las instrucciones, los planos; mientras que el _contenedor_ es la construcción real, la instacia que está corriendo, a partir de la imagen.
 
-Una _imagen_ es similar al plano o conjunto de planos que se requieren para construir un apartamento, mientras que el _contenedor_ es el apartamento totalmente construido. 
+Una _imagen_ es similar al plano o conjunto de planos que se requieren para construir un apartamento, mientras que el _contenedor_ es el apartamento totalmente construido.
+
+Las imágenes frecuentemente están basadas en otras imágenes con algunos ajustes adicionales hechos a la medida.
+
+#### 2.3.2.8. Dockerfile
+Para nuestro proyecto Django necesitamos crear una imagen personalizada, que contenga a Python, pero también instalamos nuestro código y detalles de configuración adicionales.
+
+Para crear nuestra propia imagen crearemos un archivo especial conocido como `Dockerfile`, el cual define los pasos para crear y correr nuestra imagen personalizada.
+
+Para ello, se crea un nuevo archivo llamado `Dockerfile` en la carpeta de `cha2-hello`al mismo nivel que el archivo `manage.py`. Dentro de este archivo se agrega el siguiente código:
+
+```
+# En Dockerfile
+# Hala la imagen base
+FROM python:3.10.4-slim-bullseye
+
+# Ajusta las variables del entorno
+ENV PIP_DISABLE_PIP_VERSION_CHECK 1
+ENV PYTHONDOWNWRITEBYTECODE 1
+ENV PYTHONUNBUFFERED 1
+
+# Ajusta el directorio de trabajo
+WORKDIR / code
+
+# Instale dependencias
+COPY ./requirements.txt .
+RUN pip install -r requirements.txt
+
+# Copia el proyecto
+COPY . .
+```
+
+   
 
 
   
