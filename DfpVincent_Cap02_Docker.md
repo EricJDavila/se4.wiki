@@ -107,6 +107,15 @@ urlpatterns = [
     path("", include("pages.urls")), #Redirige a "pages.urls".
 ]
 ```
-En vez de establecer una plantilla para la vista, por ahora solo escribiremos un mensaje fijo (hardcore) en nuestra capa de vista en `pages/views.py`, la cual escribe en la salida "Hola, mundo de niños!". 
+En vez de establecer una plantilla para la vista, por ahora solo escribiremos un mensaje fijo (hardcore) en nuestra capa de vista en `pages/views.py`, la cual escribe en la salida "Hola, mundo de niños!".
+
+```
+# En pages/urls.py
+from django.http import HttpResponse
+
+def home_page_view(request):
+    return HttpResponse("Hola mundo de niños!")
+```
+ 
 
   
