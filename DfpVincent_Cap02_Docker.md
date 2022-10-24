@@ -72,7 +72,7 @@ Los tres comandos son los siguientes:
 Con esto se puede ver corriendo el servidor web en la dirección `localhost:8000`.
 
 ### 2.3.2. Páginas App
-
+Ahora se creará una simple página de inicio (home page). Para ello, se para el servidor local con `Control + C` y se usa el comando `startapp` agregando el nombre de la página deseado.
 
  
 
