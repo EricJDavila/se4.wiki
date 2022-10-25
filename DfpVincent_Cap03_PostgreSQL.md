@@ -86,7 +86,7 @@ docker build .
 
 Después creamos el archivo `docker-compose.yml`.
 
-## Modo Detached
+### 3.2.1. Modo Detached
 Ahora arrancaremos nuestro contenedor, pero esta vez en modo `detached` el cual requiere que incluyamos la bandera -d o -detached (ambas hacen la misma cosa).
 
 ```
@@ -103,6 +103,6 @@ docker-compose exec web python manage.py createsuperuser
 ```
 
 ## 3.3. PostgreSQL
-
+PostgreSQL es un tipo de base de datos que puede ser usada por casi cualquier lenguaje de programación. Para conectarse a una base de datos se requiere un _adaptador_.
 
   
