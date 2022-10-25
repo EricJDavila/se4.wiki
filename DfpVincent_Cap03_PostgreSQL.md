@@ -190,7 +190,7 @@ Por conveniencia haremos las siguientes asignaciones:
 * `HOST`: db. # Definido en docker_compose.yml
 * `PORT`: 5432. # Este es el puerto por defecto de Postgres
 
-La modoficación del archivo queda así:
+La modificación del archivo queda así:
 
 ```
 DATABASES = {
