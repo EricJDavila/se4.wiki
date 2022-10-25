@@ -120,4 +120,6 @@ sqlparse==0.4.3
 tzdata==2022.5
 pyscopg2-binary==2.9.3
 ```
- 
+
+### 3.3.1. docker-compose.yml
+En el archivo existente `docker-compose.yml` agregue un nuevo servicio llamado `db`. 
