@@ -159,4 +159,27 @@ services:
 ### 3.3.3. Bases de datos
 El tercero y último paso es actualizar el archivo `django_project/settings.py` para usar PostgreSQL y no SQLite. Entre a la línea donde se indica la configuración de DATABASES.
 
-Por defecto Django especifica a `db.sqlite3` como el motor de la base de datos, le da el nombre de `db.sqlite3, y la coloca en BASE_DIR, lo cual significa que que está en el directorio a nivel de proyecto.      
+Por defecto Django especifica a `db.sqlite3` como el motor de la base de datos, le da el nombre de `db.sqlite3, y la coloca en la BASE_DIR, lo cual significa que que está en el directorio a nivel de proyecto.
+
+```
+# En django_project/settings.py
+# Database
+# https://docs.djangoproject.com/en/4.1/ref/settings/#databases
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
+    }
+}
+```
+
+Para hacer el cambio a PostgreSQL actualizaremos la configuración del motor (`ENGINE`). 
+
+PostgreSQL requiere de:
+* Un nombre (`NAME`).
+* Un usuario (`USER`).
+* Una contraseña (`PASSWORD`).
+* Un computador o servidor donde se aloja la base de datos (`HOST`).
+* Un puerto (`PORT`).
+       
