@@ -42,6 +42,7 @@ Lo que sigue es crear un archivo de `requirements.txt`, así:
 Ahora, haremos el cambio de nuestro proyecto a Docker.
 
 Primero,  desactivamos el ambiente virtual:
+
 ```
 (.venv) $ deactivate
 ```
@@ -94,5 +95,24 @@ volumes:
 ```
 Antes de correr los contenedores es conveniente agregar dos archivos: `.dockerignore` y `.gitignore`.
 
-Y después corremos el los containers:
+```
+# En .dockerignore
+.venv
+db.sqlite3
+.git
+.gitignore
+ch4-bookstore.code-workspace
+```
+
+
+```
+# En .gitignore
+.venv
+__pycache__/
+db.sqlite3
+ch4-bookstore.code-workspace
+```
+
+
+Y después corremos los containers:
 
