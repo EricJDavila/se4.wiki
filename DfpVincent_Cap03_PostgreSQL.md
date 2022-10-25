@@ -182,4 +182,26 @@ PostgreSQL requiere de:
 * Una contraseña (`PASSWORD`).
 * Un computador o servidor donde se aloja la base de datos (`HOST`).
 * Un puerto (`PORT`).
-       
+
+Por conveniencia haremos las siguientes asignaciones:
+* `NAME`: postgres.
+* `USER`: postgres.
+* `PASSWORD`: postgres.
+* `HOST`: db. # Definido en docker_compose.yml
+* `PORT`: 5432. # Este es el puerto por defecto de Postgres
+
+La modoficación del archivo queda así:
+
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'postgres',
+        'USER': 'postgres',
+        'PASSWORD': 'postgres',
+        'HOST': 'postgres', # Definido en docker-compose.yml
+        'PORT': 5432, # El puerto por defecto de postgres.
+    }
+}
+```
+        
