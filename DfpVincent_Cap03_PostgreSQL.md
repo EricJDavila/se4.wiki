@@ -32,6 +32,7 @@ Después creamos un nuevo proyecto llamado django_project, migramos nuestra base
 (.venv) $ python manage.py migrate
 (.venv) $ python manage.py runserver
 ```
- 
-    
+En la página http://localhost:8000 se observa que el sitio web de Django está corriendo en el ambiente virtual. 
+
+El último paso antes de pasar a Docker es crear el archivo `requirements.txt`.    
    
