@@ -45,7 +45,7 @@ Primero,  desactivamos el ambiente virtual:
 ```
 (.venv) $ deactivate
 ```
-Luego necesitamos crear un archivo `Dockerfile` y un archivo docker-compose.yml`.
+Luego necesitamos crear un archivo `Dockerfile` y un archivo `docker-compose.yml`.
 
 ```
 # En Dockerfile
