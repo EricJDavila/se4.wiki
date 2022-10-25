@@ -130,4 +130,29 @@ Dentro del servicio `web` especificamos cuál versión de PostgreSQL utilizaremo
 
 Los contenedores Docker son efímeros, lo que quiere decir que cuando el contenedor para, toda la información se pierde. La solución a esto es crear un montaje de `volumes` llamado postgres_data y entonces lo unimos a un directorio dedicado dentro del contenedor en la localización `/var/lib/postgresql/data/`.
 
-El paso final es agregar una **autenticación de confianza** (`trust_authentication`) al entorno para la `db`.    
+El paso final es agregar una **autenticación de confianza** (`trust_authentication`) al entorno para la `db`.
+
+Para grandes bases de datos con muchos usuarios es recomendable ser más explícito con los permisos, pero esta configuración es una buena selección cuando hay un solo desarrollador. Aquí se muestra cómo actualizamos el archivo:
+
+```
+# docker-compose.yml
+version: "3.9"
+services:
+  web:
+    build: .
+    command: python manage.py runserver 0.0.0.0:8000
+    volumes:
+      - .:/code
+    ports:
+    - "8000:8000"
+    depends_on:
+      - db
+
+  db:
+    image: postgres:13
+    volumes:
+      - postgres_data:/var/lib/postgresql/data/
+    enviroment:
+      - "POSTGRES_HOST_AUTH_METHOD=trust"
+```
+    
