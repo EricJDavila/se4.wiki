@@ -119,3 +119,26 @@ django-compose up -d --build
 ```
 Con esto aparece corrrectamente la página de bienvenida de Django en http://localhost:8000.
 
+## 4.3. PostgreSQL con Django en Docker
+Aunque ya tenemos instalado el paquete `psycopg2-binary` y tenemos a PostgreSQL disponible en nuestro archivo `docker-compose.yml`, tenemos que decirle explícitamente a Django cuál tipo de base de datos utilizar.
+
+```
+# Database
+# https://docs.djangoproject.com/en/4.0/ref/settings/#databases
+
+DATABASES = {
+    "default": {
+        "ENGINE": "django.db.backends.postgresql",
+        "NAME": "postgres",
+        "USER": "postgres",
+        "PASSWORD": "postgres",
+        "HOST": "db",  # set in docker-compose.yml
+        "PORT": 5432,  # default postgres port
+    }
+}
+```
+
+
+## 4.4.
+
+    
