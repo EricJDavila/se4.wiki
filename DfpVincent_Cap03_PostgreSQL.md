@@ -209,4 +209,7 @@ Y eso es todo. Ahora podemos construir la nueva imagen y los dos contenedores en
 
 ```
 docker-compose up -d --build
-```         
+```
+### 3.3.4. Nueva base de datos
+Ya que ahora estamos usando PostgreSQL y no SQLite 
+         
