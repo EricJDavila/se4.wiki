@@ -42,4 +42,31 @@ El último paso antes de pasar a Docker es crear el archivo `requirements.txt`.
 Esta instrucción genera un nuevo archivo requirements.txt que contiene el contenido anclado de nuestro entorno virtual. 
     
 ## 3.2. Docker
-Para pasar la aplicación al contenedor Docker, primero desactivamos el ambiente virtual y entonces creamos un archivo `Dockerfile`.    
+Para pasar la aplicación al contenedor Docker, primero desactivamos el ambiente virtual y entonces creamos un archivo `Dockerfile`.
+
+```
+(.venv) $ deactivate
+```
+
+Luego creamos un archivo `Dockerfile`a nivel del archivo `manage.py` con el siguiente contenido:
+
+```
+# En Dockerfile
+# Hala la imagen base
+FROM python:3.10.4-slim-bullseye
+
+# Ajusta las variables del entorno
+ENV PIP_DISABLE_PIP_VERSION_CHECK 1
+ENV PYTHONDOWNWRITEBYTECODE 1
+ENV PYTHONUNBUFFERED 1
+
+# Ajusta el directorio de trabajo
+WORKDIR /code
+
+# Instale dependencias
+COPY ./requirements.txt .
+RUN pip install -r requirements.txt
+
+# Copia el proyecto
+COPY . .
+```  
