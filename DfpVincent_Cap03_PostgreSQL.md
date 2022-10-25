@@ -17,12 +17,21 @@ El desafio de usar una base de datos que no funcione basada en un archivo es que
 ## 3.1. Configuración de Django
 Cree una carpeta che3-postgresql dentro del directorio /code.
 
-Luego se crea el entorno virtual:
+Luego se crea el entorno virtual y s einstala Django en dicho ambiente virtual:
 
 ```
 python -m venv .venv
 Set-ExecutionPolicy -ExecutionPolicy RemotesSigned -Scope CurrentUser
-.venv/Scripts/Activate.ps1 
+.venv/Scripts/Activate.ps1
+python -m pip install django~=4.1.0 
 ```
-Después creamos un nuevo proyecto llamado django_project, migramos nuestra base de datos y corremos el servidor web.     
+Después creamos un nuevo proyecto llamado django_project, migramos nuestra base de datos y corremos el servidor web.
+
+```
+(.venv) $ django-admin startproject django_project
+(.venv) $ python manage.py migrate
+(.venv) $ python manage.py runserver
+```
+ 
+    
    
