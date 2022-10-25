@@ -3,12 +3,17 @@ Una de las diferencias inmediatas entre una "aplicación de juguete" y una aplic
 
 Sin embargo, esta conveniencia viene con un costo. Generalmente hablando, SQLite no es una buena selección de base de datos para sitios web profesionales. Aunque es bueno usar SQLite localmente mientras se desarrolla el prototipo de una idea, es raro que se use a SQLite como la base de datos en un proyecto en producción.
 
-Django se despacha con soporte para cinco (5) bases de datos:
+Django se despacha con soporte para cinco (5) tipos de bases de datos:
 * PostgreSQL
 * MySQL
 * MariaDB
 * Oracle
 * SQLite
 
-   
+En este libro se usará la base de datos **PostgreSQL** porque es la más popular entre los desarrolladores de Django, sin embargo, la belleza del ORM (Object Relational Mapper) de Django es que aún si queremos usar otra base de datos, el código actual que escribimos será casi idéntico. El ORM de Django manejará la traducción automáticamente del código Python a SQL, configurado para cada tipo de base de datos.
+
+El desafio de usar una base de datos que no funcione basada en un archivo es que se debe instalar y correr localmente si usted quiere imitar fielmente el ambiente de producción en su propio computador. Es una práctica recomendada usar la misma base de datos localmente y en el ambiente de producción.
+
+## 3.1. Configuración de Django
+     
    
