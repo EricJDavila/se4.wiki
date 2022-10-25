@@ -128,4 +128,6 @@ El servicio **web** depende para poder correr del servicio **db**, por eso se ag
 
 Dentro del servicio `web` especificamos cuál versión de PostgreSQL utilizaremos. Aunque ya se liberó la version 15, en el libro se usará la versión 13.
 
-Los contenedores Docker son efímeros, lo que quiere decir que cuando el contenedor para, toda la información se pierde. La solución a esto es crear un montaje de `volumes` llamado postgres_data y entonces lo unimos a un directorio dedicado dentro del contenedor en la localización `/var/lib/postgresql/data/`    
+Los contenedores Docker son efímeros, lo que quiere decir que cuando el contenedor para, toda la información se pierde. La solución a esto es crear un montaje de `volumes` llamado postgres_data y entonces lo unimos a un directorio dedicado dentro del contenedor en la localización `/var/lib/postgresql/data/`.
+
+El paso final es agregar una **autenticación de confianza** (`trust_authentication`) al entorno para la `db`.    
