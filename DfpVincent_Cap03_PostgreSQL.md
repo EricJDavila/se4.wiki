@@ -103,6 +103,21 @@ docker-compose exec web python manage.py createsuperuser
 ```
 
 ## 3.3. PostgreSQL
-PostgreSQL es un tipo de base de datos que puede ser usada por casi cualquier lenguaje de programación. Para conectarse a una base de datos se requiere un _adaptador_.
+PostgreSQL es un tipo de base de datos que puede ser usada por casi cualquier lenguaje de programación. Para conectarse a una base de datos se requiere un _adaptador_, y esto es lo que hace **Psycopg**. **Psycopg** es el más popular adaptador de bases de datos a Python.
 
-  
+Por ahora, lo primero es parar el contenedor Docker con la instrucción:
+
+```
+docker-compose down
+```
+
+Como estamos en el entorno de Docker, para instalar el paquete de `psycopg2-binary==2.9.3` lo incluímos en el archivo requirements.txt.
+
+```
+asgiref==3.5.2
+Django==4.1.2
+sqlparse==0.4.3
+tzdata==2022.5
+pyscopg2-binary==2.9.3
+```
+ 
