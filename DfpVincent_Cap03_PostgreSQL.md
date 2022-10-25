@@ -24,5 +24,5 @@ python -m venv .venv
 Set-ExecutionPolicy -ExecutionPolicy RemotesSigned -Scope CurrentUser
 .venv/Scripts/Activate.ps1 
 ```
-     
+Después creamos un nuevo proyecto llamado django_project, migramos nuestra base de datos y corremos el servidor web.     
    
