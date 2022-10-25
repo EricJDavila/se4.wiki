@@ -152,7 +152,7 @@ services:
     image: postgres:13
     volumes:
       - postgres_data:/var/lib/postgresql/data/
-    enviroment:
+    environment:
       - "POSTGRES_HOST_AUTH_METHOD=trust"
 ```
 
@@ -204,4 +204,9 @@ DATABASES = {
     }
 }
 ```
-        
+
+Y eso es todo. Ahora podemos construir la nueva imagen y los dos contenedores en modo de segundo plano con el siguiente comando:
+
+```
+docker-compose up -d --build
+```         
