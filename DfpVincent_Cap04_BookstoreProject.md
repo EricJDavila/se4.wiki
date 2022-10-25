@@ -112,7 +112,10 @@ __pycache__/
 db.sqlite3
 ch4-bookstore.code-workspace
 ```
+Y después corremos los contenedores:
 
-
-Y después corremos los containers:
+```
+django-compose up -d --build
+```
+Con esto aparece corrrectamente la página de bienvenida de Django en http://localhost:8000.
 
