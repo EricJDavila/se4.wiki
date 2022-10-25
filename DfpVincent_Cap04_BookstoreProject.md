@@ -92,7 +92,7 @@ services:
 volumes:
   postgres_data:
 ```
-
+Antes de correr los contenedores es conveniente agregar dos archivos: `.dockerignore` y `.gitignore`.
 
 Y después corremos el los containers:
 
