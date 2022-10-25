@@ -124,4 +124,4 @@ pyscopg2-binary==2.9.3
 ### 3.3.1. docker-compose.yml
 En el archivo existente `docker-compose.yml` agregue un nuevo servicio llamado `db`. Un nuevo servicio significa que se crea un nuevo contenedor. Es decir, en esta aplicación habrá dos contenedores separados corriendo en nuestro host de Docker: web para el servidor local de Django y db para nuestra base de datos PostgreSQL.
 
-El servicio **web** depende para poder correr del servicio **db**, por eso se agrega una línea que indique esto: `depends_on: -db` al servicio web.  
+El servicio **web** depende para poder correr del servicio **db**, por eso se agrega una línea al servicio web que indique esto: `depends_on: -db`.  
