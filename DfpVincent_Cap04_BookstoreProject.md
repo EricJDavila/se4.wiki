@@ -141,7 +141,7 @@ DATABASES = {
 ## 4.4. Modelo de usuario personalizado
 La documentación oficial de Django **recomienda fuertemente** que se implemente un _modelo de usuario personalizado_. ¿Por qué? Porque en algún momento de la vida de su proyecto usted necesitará hacer cambios al modelo de `User` que ya viene incluido en Django y si usted no ha arrancado con un modelo de usuario personalizado desde el principio con el primer comando `migrate` que usted corra, entonces usted estará en un mundo de heridas porque `User` esta atado de manera muy entrelazada con el resto de Django internamente. Es muy desafiante cambiar el modelo de usuario de un cliente a mitad de un proyecto.
 
-Un punto de confusión para muchas personas, es que los modelos de usuario personalizados fueron agregados en Django 1.5. Hasta ese momento el enfoque recomendado era agregar un `CampoUnoAUno`, frecuentemente llamdo el `El modelo del Perfil` para el `User`. Esto se verá frecuentemente en proyectos antiguos.Pero en estos días un modelo de usuario de cliente es el enfoque más común.      
+Un punto de confusión para muchas personas, es que los modelos de usuario personalizados fueron agregados en Django 1.5. Hasta ese momento el enfoque recomendado era agregar un `CampoUnoAUno`, frecuentemente llamdo el `El modelo del Perfil` para el `User`. Esto se verá frecuentemente en proyectos antiguos. Pero en estos días un modelo de usuario de cliente es el enfoque más común.      
 
  
 
