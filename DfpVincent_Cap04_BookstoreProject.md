@@ -7,7 +7,7 @@ En este capítulo:
 * Agregaremos un modelo de usuario personalizado.
 * Escribiremos nuestro primer programa de prueba (test).
 
-## 4.2. Django en ambiente virtual 
+## 4.1. Django en ambiente virtual 
 
 A continuación, creamos un directorio `ch4-bookstore`, creamos un ambiente virtual e instalamos Django y psycopg2.
 
