@@ -38,4 +38,61 @@ Lo que sigue es crear un archivo de `requirements.txt`, así:
 (.venv) $ pip freeze > requirements.txt
 ```
 
-## 4.2. Docker
+## 4.2. Django en Docker
+Ahora, haremos el cambio de nuestro proyecto a Docker.
+
+Primero,  desactivamos el ambiente virtual:
+```
+(.venv) $ deactivate
+```
+Luego necesitamos crear un archivo `Dockerfile` y un archivo docker-compose.yml`.
+
+```
+# En Dockerfile
+# Pull base image
+FROM python:3.10.4-slim-bullseye
+
+# Set environment variables
+ENV PIP_DISABLE_PIP_VERSION_CHECK 1
+ENV PYTHONDONTWRITEBYTECODE 1
+ENV PYTHONUNBUFFERED 1
+
+# Set work directory
+WORKDIR /code
+
+# Install dependencies
+COPY ./requirements.txt .
+RUN pip install -r requirements.txt
+
+# Copy project
+COPY . .
+```
+
+```
+# En docker-compose.yml
+version: "3.9"
+
+services:
+  web:
+    build: .
+    command: python /code/manage.py runserver 0.0.0.0:8000
+    volumes:
+      - .:/code
+    ports:
+      - 8000:8000
+    depends_on:
+      - db
+  db:
+    image: postgres:13
+    volumes:
+      - postgres_data:/var/lib/postgresql/data/
+    environment:
+      - "POSTGRES_HOST_AUTH_METHOD=trust"
+
+volumes:
+  postgres_data:
+```
+
+
+Y después corremos el los containers:
+
