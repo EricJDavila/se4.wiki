@@ -69,4 +69,40 @@ RUN pip install -r requirements.txt
 
 # Copia el proyecto
 COPY . .
-```  
+```
+Antes de construir la imagen creamos un archivo `.dockerignore`.
+
+```
+# En .dockerignore
+.venv
+.git
+.gitignore
+```
+Luego creamos la imagen de docker:
+
+```
+docker build .
+```
+
+Después creamos el archivo `docker-compose.yml`.
+
+## Modo Detached
+Ahora arrancaremos nuestro contenedor, pero esta vez en modo `detached` el cual requiere que incluyamos la bandera -d o -detached (ambas hacen la misma cosa).
+
+```
+docker-compose up -d
+```
+En la página http://localhost:8000 se observa que el sitio web de Django está corriendo en el contenedor de Docker. 
+
+El modo Detached corre los contenedores en segundo plano, lo cual significa que podemos usar una sola pantalla de Power Shell, sin necesidad de abrir otra pantalla separada. 
+
+Ahora que trabajamos con Docker, a las instrucciones se les debe anteponer: `docker-compose exec [servicio]`. Por ejemplo, si queremos crear un superusuario:
+
+```
+docker-compose exec web python manage.py createsuperuser
+```
+
+## 3.3. PostgreSQL
+
+
+  
