@@ -15,5 +15,14 @@ En este libro se usará la base de datos **PostgreSQL** porque es la más popula
 El desafio de usar una base de datos que no funcione basada en un archivo es que se debe instalar y correr localmente si usted quiere imitar fielmente el ambiente de producción en su propio computador. Es una práctica recomendada usar la misma base de datos localmente y en el ambiente de producción.
 
 ## 3.1. Configuración de Django
+Cree una carpeta che3-postgresql dentro del directorio /code.
+
+Luego se crea el entorno virtual:
+
+```
+python -m venv .venv
+Set-ExecutionPolicy -ExecutionPolicy RemotesSigned -Scope CurrentUser
+.venv/Scripts/Activate.ps1 
+```
      
    
