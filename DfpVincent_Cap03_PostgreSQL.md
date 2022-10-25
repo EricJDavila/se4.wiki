@@ -155,4 +155,8 @@ services:
     enviroment:
       - "POSTGRES_HOST_AUTH_METHOD=trust"
 ```
-    
+
+### 3.3.3. Bases de datos
+El tercero y último paso es actualizar el archivo `django_project/settings.py` para usar PostgreSQL y no SQLite. Entre a la línea donde se indica la configuración de DATABASES.
+
+Por defecto Django especifica a `db.sqlite3` como el motor de la base de datos, le da el nombre de `db.sqlite3, y la coloca en BASE_DIR, lo cual significa que que está en el directorio a nivel de proyecto.      
