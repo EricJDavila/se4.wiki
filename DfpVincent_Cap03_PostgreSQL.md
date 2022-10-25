@@ -211,5 +211,49 @@ Y eso es todo. Ahora podemos construir la nueva imagen y los dos contenedores en
 docker-compose up -d --build
 ```
 ### 3.3.4. Nueva base de datos
-Ya que ahora estamos usando PostgreSQL y no SQLite 
+Ya que ahora estamos usando PostgreSQL y no SQLite nuestra base de datos está vacía. Por ello, cuando se consulta `http://localhost:8000/admin` se obtendrá un mensaje de error.
+
+Para solucionar esto, se crea un nuevo superusuario. En este caso creo un superusuario llamado _edavila_, con las siguientes instrucciones:
+
+```
+docker-compose exec web python manage.py migrate
+docker-compose exec web python manage.py createsuperuser
+```
+Para parar los dos contenedores se ejecuta:
+
+```
+docker-compose down
+```
+### 3.3.5. Git
+Ahora, vamos a salvar nuestros cambios con Git. Iniciemos un nuevo Git y hagamos un chequeo de estado.
+
+```
+git init
+git status
+```
+
+Antes de realizar el primer compromiso es buena idea agregar un archivo .gitignore. Se adiciona un archivo .gitignore:
+
+```
+# En .gitignore
+.venv
+db.sqlite3
+__pycache__/
+ch3-postgresql.code-workspace
+```
+Se realiza el primer compromiso:
+
+```
+git add .
+git commit -m 'ch3'
+```
+### 3.3.6. Conclusión
+La meta de este capítulo fue demostrar cómo trabajan Docker y PostgreSQL en un proyecto Django. Con Docker, ya no se requiere usar los ambientes virtuales.
+
+
+
+
+
+
+ 
          
