@@ -34,5 +34,12 @@ Después creamos un nuevo proyecto llamado django_project, migramos nuestra base
 ```
 En la página http://localhost:8000 se observa que el sitio web de Django está corriendo en el ambiente virtual. 
 
-El último paso antes de pasar a Docker es crear el archivo `requirements.txt`.    
-   
+El último paso antes de pasar a Docker es crear el archivo `requirements.txt`.
+
+```
+(.venv) $ pip freeze > requirements.txt
+```
+Esta instrucción genera un nuevo archivo requirements.txt que contiene el contenido anclado de nuestro entorno virtual. 
+    
+## 3.2. Docker
+Para pasar la aplicación al contenedor Docker, primero desactivamos el ambiente virtual y entonces creamos un archivo `Dockerfile`.    
