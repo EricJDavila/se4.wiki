@@ -140,6 +140,6 @@ DATABASES = {
 
 
 ## 4.4. Modelo de usuario personalizado
-
+La documentación de oficial de Django **recomienda fuertemente** que se implemente un _modelo de usuario personalizado_. 
 
     
