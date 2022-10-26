@@ -343,6 +343,18 @@ Hemos importado ambos `get_user_model` y `TestCase` antes de crear una clase `Cu
 
 * Para `test_create_superuser` seguimos un patrón similar, pero referenciamos a `create_superuser` en vez de `create_user`. La diferencia entre los dos usuarios es que el superusuario debería tener las banderas `is_staff` y `is_superuser` en estado `True`.
 
+Para correr nuestras pruebas dentro de Docker corremos el siguiente comando:
+
+```
+docker-compose exec web python manage.py test
+```  
+Se observa que corren dos pruebas y el resultado es OK.
+
+## 4.9. Git
+Es bueno comprometer nuestro trabajo. Iniciamos un nuevo Git en la carpeta del proyecto y observamos el estado de los archivos.
+
+## 4.10. Conclusión
+Nuestro proyecto de Bookstore está ahora corriendo con Docker y PostgreSQL. Nosotros hemos configurado un modelo de usuario personalizado. En el próximo capítulo se desarrollará la aplicación `pages` para las páginas estáticas.
 
    
    
