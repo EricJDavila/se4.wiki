@@ -272,4 +272,78 @@ class CustomUserAdmin(UserAdmin):
     ]
 
 admin.site.register(CustomUser, CustomUserAdmin)
-```        
+```
+
+## 4.6. Superusuario
+Una buena forma de confirmar que nuestro modelo de usuario personalizado está arriba y corriendo apropiadamente es crear una cuenta de superusuario, de forma que podamos registrarnos en admin. Este comando accesará por debajo a `CustomUserCreationForm`.
+
+```
+docker-compose exec web python manage.py createsuperuser
+```
+En la página http://localhost:8000/admin se puede ver el nombre del nuevo superusuario.
+
+## 4.7. Pruebas
+Ya que agregamos nuevas funcionalidades a nuestro proyecto, nosotros deberíamos probarlas. Ya sea que sea un desarrollador individual o un equipo, las pruebas son importantes. El "código sin pruebas se rompe cuando es diseñado".
+
+Hay dos principales tipos de prueba:
+* _Pruebas  Unitarias_. Son más pequeñas, rápidas y aisladas para una prueba específica de funcionalidad.
+* _Pruebas de integración_. Son más largas, lentas y usadas para probar toda una aplicación o un flujo de usuario, como pagos, que cubren múltiples pantallas.
+
+Usted debería escribir muchas pruebas unitarias y una pequeña cantidad de pruebas de integración.
+
+El lenguaje de programación Python contiene su propio _marco de pruebas unitarias_ y Django tiene un _marco de pruebas automatizadas_ que extiende esto con mútiples adiciones en el contexto de la web.
+
+No hay excusa para escribir muchas pruebas; ellas le ahorrarán mucho de su tiempo de desarrollo.
+
+Es importante notar que no todo necesita ser probado. Por ejemplo, cualquier característica de Django que ya viene incluída en el marco, ya contiene pruebas en su código fuente. Si nosotros usamos en nuestro proyecto, el modelo de `User` que viene por defecto, no necesitamos probarlo. Pero, ya nosotros creamos el modelo `CustomUser`, entonces si deberíamos probarlo.
+
+## 4.8. Pruebas unitarias
+Para escribir pruebas unitarias en Django usaremos **TestCase** el cual es, en sí mismo, una extensión del **TestCase** de Python.
+
+Nuestra aplicación `accounts` ya contiene un archivo `tests.py` el cual fue agregado automáticamente cuando el comando `startapp` fue usado. Actulamente este archivo está en blanco. Vamos a modificar esto.
+
+Normalmente, cada método debe ser prologado o introducido con `test` para ser corrido por la suite de Django. Es también una buena idea ser suficientemente descriptivo con los nombres de sus pruebas unitarias ya que los proyectos maduros tienen cientos o miles de pruebas.
+
+```
+# En tests.py
+from django.contrib.auth import get_user_model
+from django.test import TestCase
+
+class CustomUserTests(TestCase):
+    def test_create_user(self):
+        User = get_user_model()
+        user = User.objects.create_user(
+            username="will",
+            email="will@email.com",
+            paasword="testpass123"
+        )
+        self.assertEqual(user.username, "will")
+        self.assertEqual(user.email, "will@email.com")
+        self.assertTrue(user.is_active)
+        self.assertEqual(user.is_staff)
+        self.assertFalse(user.is_superuser)
+
+    def test_create_superuser(self):
+        User = get_user_model()
+        admin_user = User.objects.create_superuser(
+            username="superadmin",
+            email="superadmin@email.com",
+            password="testpass123"
+        )
+
+        self.assertEqual(admin_user.username, "superadmin")
+        self.assertEqual(admin_user.email, "superadmin@email.com")
+        self.assertTrue(admin_user.is_active)
+        self.assertTrue(admin_user.is_staff)
+        self.assertTrue(admin_user.is_superuser)
+```
+Hemos importado ambos `get_user_model` y `TestCase` antes de crear una clase `CustomUserTest`. Dentro de esta clase hay dos pruebas separadas. 
+
+* La prueba `test_create_user` confirma que un nuevo usuario puede ser creado. Primero, asignamos nuestro modelo de usuario a la variable `User` y entonces creamos uno, por medio del método de gestión `create_user`, el cual hace el trabajo real de crear un nuevo usuario con los permisos apropiados.
+
+* Para `test_create_superuser` seguimos un patrón similar, pero referenciamos a `create_superuser` en vez de `create_user`. La diferencia entre los dos usuarios es que el superusuario debería tener las banderas `is_staff` y `is_superuser` en estado `True`.
+
+
+   
+   
+          
