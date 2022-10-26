@@ -27,6 +27,7 @@ INSTALLED_APPS = [
 ]
 ```
 
+## 5.3.  Actualizar templates
 Actualizaremos también `TEMPLATES` de manera que Django busque un folder `templates` a nivel de proyecto. Por defecto Django busca dentro de cada aplicación por un folder de `templates`, pero organizar todos los `templates` en un espacio es más fácil de manejar.
 
 ```
@@ -45,4 +46,11 @@ TEMPLATES = [
         },
     },
 ]
-```    
+```
+Note que la actualización de la configuación de DIRS significa que Django también mirará en este nueva carpeta; pero el aún mirará en cualquiera de las carpetas de templates que están dentro de una aplicación.
+
+## 5.4. Plantillas (templates)
+Es tiempo de crear una carpeta `templates` dentro de nuestro proyecto. Dentro de dicha carpeta ceraremos dos archivos: `_base.html` y `home,html`. El primero es un archivo a nivel de base que será heredado por los otros archivos de páginas; mientras que el archivo `home.html` será nuestra homepage.
+
+La plantilla base se nombra con un guión abajo, `_base.html`. Esta es una práctica que muchos desarrolladores prefieren, para indicar que otros archivos heredarán sus características de esta página.
+     
