@@ -242,4 +242,34 @@ class CustomUserChangeForm (UserChangeForm):
 ``` 
 Muy al comienzo importamos el modelo `CustomerUser` por medio de **get_user_model**, el cual mira a nuestra configuración de `AUTH_USER_MODEL` en `settings.py`. Esto se puede ver un poco como circular que si se importara directamente `CustomerUser`aquí, pero esto refuerza la idea de hacer una única referencia al modelo de usuario personalizado en vez de referirse directamente a él, durante todo nuestro proyecto.
 
-Después, nosotros importamos `UserCreationForm` y `UserChangeForm`, ambos de los cuáles serán extendidos. Entonces, creamos dos nuevas formas o plantillas, `CustomUserCreationForm` y `CustomUserChangeForm`, que extiende las formas del usuario base importadas previamente y especifica el intercambio en nuestro modelo `CustomerUser` y despliega los campos `mail` y `username`. _El campo `password` está implícitamente incluido por defecto y no se necesita nombralo explícitamente_.      
+Después, nosotros importamos `UserCreationForm` y `UserChangeForm`, ambos de los cuáles serán extendidos. Entonces, creamos dos nuevas formas o plantillas, `CustomUserCreationForm` y `CustomUserChangeForm`, que extiende las formas del usuario base importadas previamente y especifica el intercambio en nuestro modelo `CustomerUser` y despliega los campos `mail` y `username`. _El campo `password` está implícitamente incluido por defecto y no se necesita nombralo explícitamente_.
+
+## 4.6. Administración de Usuario Personalizado
+Finalmente tenemos que actualizar nuestro archivo `accounts/admin.py`.
+
+El `admin` es un lugar común para manipular los datos de los usuarios y hay un acople ajustado entre el `User` que ya viene construido en Django y el `admin`. 
+
+Nosotros extenderemos el `UserAdmin` a `CustomerUserAdmin` y le decimos a Django que use nuestras nuevas formas y el modelo de usario personalizado. Nosotros también podemos listar *cualquiera de los atributos de usuario* que queramos, pero por ahora nos enfocaremos en tres: email, username y status del superusuario.
+
+```
+# En accounts/admin.py
+from django.contrib import admin
+from django.contrib.auth import get_user_model
+from django.contrib.auth.admin import UserAdmin
+
+from .forms import CustomUserCreationForm, CustomUserChangeForm
+
+CustomUser = get_user_model()
+
+class CustomUserAdmin(UserAdmin):
+    add_form = CustomUserCreationForm
+    form = CustomUserChangeForm
+    model = CustomUser
+    lis_display = [
+        "email",
+        "username",
+        "is_superuser",
+    ]
+
+admin.site.register(CustomUser, CustomUserAdmin)
+```        
