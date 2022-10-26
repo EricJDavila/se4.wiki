@@ -240,6 +240,6 @@ class CustomUserChangeForm (UserChangeForm):
             "username",
         )
 ``` 
-Muy al comienzo importamos el modelo `CustomerUser` por medio de **get_user_model**, el cual mira a nuestra configuración de `AUTH_USER_MODEL` en `sttings.py`. Esto se puede ver un poco como circular que si se importara directamente `CustomerUser`aquí, pero esto refuerza la idea de hacer una única referencia al modelo de usuario personalizado en vez de referirse directamente a él, durante todo nuestro proyecto.
+Muy al comienzo importamos el modelo `CustomerUser` por medio de **get_user_model**, el cual mira a nuestra configuración de `AUTH_USER_MODEL` en `settings.py`. Esto se puede ver un poco como circular que si se importara directamente `CustomerUser`aquí, pero esto refuerza la idea de hacer una única referencia al modelo de usuario personalizado en vez de referirse directamente a él, durante todo nuestro proyecto.
 
 Después, nosotros importamos `UserCreationForm` y `UserChangeForm`, ambos de los cuáles serán extendidos. Entonces, creamos dos nuevas formas o plantillas, `CustomUserCreationForm` y `CustomUserChangeForm`, que extiende las formas del usuario base importadas previamente y especifica el intercambio en nuestro modelo `CustomerUser` y despliega los campos `mail` y `username`. _El campo `password` está implícitamente incluido por defecto y no se necesita nombralo explícitamente_.      
