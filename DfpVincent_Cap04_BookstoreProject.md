@@ -214,5 +214,32 @@ Entonces corra `migrate` para inicializar la base de datos por primera vez:
 ```
 docker-compose exec web python manage.py migrate
 ```
+## 4.5. Formas de Usuario personalizado
+Un modelo de usuario puede ser creado y editado dentro de la aplicación de administración Django. Así que nosotros necesitamos actualizar las formas que ya vienen construidas por defecto y hacerlas apuntar a `CustomUser`en vez de `User`.
 
-     
+En el editor de texto cree un nuevo archivo llamado `accounts/forms.py` y agregue el siguiente código, para cambiar a `CustomUser`.
+
+```
+# En accounts/forms.py
+from django.contrib.auth import get_user_model
+from django.contrib.auth.forms import UserCreationForm, UserChangeForm
+
+class CustomUserCreationForm(UserCreationForm):
+    class Meta:
+        model = get_user_model()
+        fields = (
+            "email",
+            "username",
+        )
+
+class CustomUserChangeForm (UserChangeForm):
+    class Meta:
+        model = get_user_model()
+        fields = (
+            "email",
+            "username",
+        )
+``` 
+Muy al comienzo importamos el modelo `CustomerUser` por medio de **get_user_model**, el cual mira a nuestra configuración de `AUTH_USER_MODEL` en `sttings.py`. Esto se puede ver un poco como circular que si se importara directamente `CustomerUser`aquí, pero esto refuerza la idea de hacer una única referencia al modelo de usuario personalizado en vez de referirse directamente a él, durante todo nuestro proyecto.
+
+Después, nosotros importamos `UserCreationForm` y `UserChangeForm`, ambos de los cuáles serán extendidos. Entonces, creamos dos nuevas formas o plantillas, `CustomUserCreationForm` y `CustomUserChangeForm`, que extiende las formas del usuario base importadas previamente y especifica el intercambio en nuestro modelo `CustomerUser` y despliega los campos `mail` y `username`. _El campo `password` está implícitamente incluido por defecto y no se necesita nombralo explícitamente_.      
