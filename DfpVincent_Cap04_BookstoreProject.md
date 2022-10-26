@@ -149,11 +149,70 @@ Un punto de confusión para muchas personas, es que los modelos de usuario perso
 Nosotros usaremos el más simple `AbstractUser` en este libro y `AbstractBaseUser` puede ser agregado más adelante si es necesario.
 
 Hay cuatro pasos que se requieren realizar para agregar un modelo de usuario de cliente a nuestro proyecto:
-* Cree un modelo `CustomUser`.
-* Actualice `django_project/settings.py`.
-* Personalice `UserCreationForm` y `UserChangeForm`.
-* Agregue el modelo de usuario cliente a `admin.py`.        
+1. Cree un modelo `CustomUser`.
+2. Actualice `django_project/settings.py`.
+3. Personalice `UserCreationForm` y `UserChangeForm`.
+4. Agregue el modelo de usuario cliente a `admin.py`.
+        
+El primer paso es crear un modelo `CustomerUser` el cual vivirá dentro de su propia aplicación. Se nombra esta aplicación como `accounts`. De aquí en adelante corrermos la mayoría de los comandos dentro de Docker en sí mismo. Porque nosotros configuramos `volumes` dentro del servicio web de `docker-compose.yml`, cualquier cambio en los archivos de sistema dentro de Docker serán reflejados en el sistema de archivos locales.
 
+```
+docker-compose exec web python manage.py startapp accounts
+```
+Cree un nuevo modelo `CustomerUser`, el cual extiende `AbstractUser`. Esto significa que nosotros estamos escencialmente haciendo una copia donde `CustomerUser` ha heredado toda la funcionalidad de `AbstractUser`, pero nosotros pasamos por alto o agregamos nuevas funcionalidades, si es necesario.
+
+Nosotros no estamos haciendo ningún cambio aún, asi que incluimos la cláusula de Python `pass`, la cual actua como un marcador de posición para nuestro código futuro.
+
+```
+# En accounts/models.py
+from django.contrib.auth.models import AbstractUser
+from django.db import models
+
+# Create your models here.
+class CustomUser(AbstractUser):
+    pass
+``` 
+Ahora vamos y ajustamos el archivo models.py y el archivo `settings.py` para indicar que hay una nueva aplicación instalada:
+
+```
+# En accounts/models.py
+from django.contrib.auth.models import AbstractUser
+from django.db import models
+
+# Create your models here.
+class CustomUser(AbstractUser):
+    pass
+
+```
  
+```
+# Application definition
 
-    
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    # Local
+    'accounts.apps.AccountsConfig',
+]
+``` 
+Nosotros también agregaremos una configuración `AUTH_USER_MODEL` al fondo del archivo con lo cual causaremos que nuestro proyecto use `CustomUser` en vez del modelo por defecto `User`.
+
+```
+AUTH_USER_MODEL = 'accounts.CustomUser'
+```
+Es tiempo de crear un archivo de migraciones para los cambios. Nosotros agregaremos el nombre de la aplicación opcional, `accounts`, al comando, de forma que únicamente los cambios para esa aplicación son incluídos.
+
+```
+docker-compose exec web python manage.py makemigrations accounts
+```
+Entonces corra `migrate` para inicializar la base de datos por primera vez:
+
+```
+docker-compose exec web python manage.py migrate
+```
+
+     
