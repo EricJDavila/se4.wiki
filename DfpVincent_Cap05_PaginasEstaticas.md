@@ -1,1 +1,48 @@
-# DfpVincent_Cap04_BookstoreProject
+# 5. Django para profesionales, capítulo 5. Páginas estáticas
+Vamos a construir una homepage para nuestro proyecto. Por ahora esta será una _página estática_ significando que no interactuará con la base de datos en ninguna forma. Después esta será una página dinámica, mostrando libros para la venta, pero esto será más adelante.
+
+En un proyecto maduro es común tener múltiples páginas estáticas, tales como una página 'Acerca de' así que vamos a crear una aplicación dedicada, `pages, para ellas.
+
+## 5.1. Creación de la aplicación `pages`.
+En la línea de comandos iniciamos una aplicación `pages` así:
+
+```
+docker-compose exec web python manage.py startapp pages
+```
+
+## 5.2. Incluir la aplicación en INSTALLED_APPS.
+
+```
+# En settings.py
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    # Local
+    'accounts.apps.AccountsConfig',
+    'pages.apps.PagesConfig',
+]
+```
+
+Actualizaremos también `TEMPLATES` de manera que Django busque un folder `templates` a nivel de proyecto. Por defecto Django busca dentro de cada aplicación por un folder de `templates`, pero organizar todos los `templates` en un espacio es más fácil de manejar.
+
+```
+TEMPLATES = [
+    {
+        'BACKEND': 'django.template.backends.django.DjangoTemplates',
+        'DIRS': [BASE_DIR / "templates"], # Nuevo
+        'APP_DIRS': True,
+        'OPTIONS': {
+            'context_processors': [
+                'django.template.context_processors.debug',
+                'django.template.context_processors.request',
+                'django.contrib.auth.context_processors.auth',
+                'django.contrib.messages.context_processors.messages',
+            ],
+        },
+    },
+]
+```    
