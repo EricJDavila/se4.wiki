@@ -53,4 +53,36 @@ Note que la actualización de la configuación de DIRS significa que Django tamb
 Es tiempo de crear una carpeta `templates` dentro de nuestro proyecto. Dentro de dicha carpeta ceraremos dos archivos: `_base.html` y `home,html`. El primero es un archivo a nivel de base que será heredado por los otros archivos de páginas; mientras que el archivo `home.html` será nuestra homepage.
 
 La plantilla base se nombra con un guión abajo, `_base.html`. Esta es una práctica que muchos desarrolladores prefieren, para indicar que otros archivos heredarán sus características de esta página.
+
+Dentro del archivo `_base_html` se escribe el siguiente código:
+
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}Librería{% endblock title %}</title>
+</head>
+<body>
+  <div class="container">
+    {% block content %}
+    {% endblock content %}
+  </div>
+</body>
+</html>
+```
+Y en el archivo `home.html`se escribe este código:
+
+```
+{% extends "_base.html" %}
+
+{% block title %}Home{% endblock title %}
+
+{% block content %}
+  <h1>Esta es nuestra página Home.</h1>
+{% endblock content %}
+```
+
+
+
      
