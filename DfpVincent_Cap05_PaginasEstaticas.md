@@ -83,6 +83,10 @@ Y en el archivo `home.html`se escribe este código:
 {% endblock content %}
 ```
 
+## 5.5. URL y Vistas
+Cada página de nuestro proyecto Django necesita un archivo `urls.py` y un archivo `views.py` para que vaya junto con la plantilla. Para los principiantes es confuso el hecho que el orden realmente no importa aquí, y que necesitemos todos los tres archivos y muy frecuentemente un cuarto, `models.py`, para la base de datos. Generalmente yo prefiero arrancar con el archivo `urls.py` y comienzo a trabajar desde allí, pero no hay una "forma correcta" de construir estos archivos conectados a la web de Django.
+
+Empecemos con nuestro archivo `urls.py` a nivel de proyecto, para establecer la ruta apropiada para las páginas web dentro de la aplicación `pages`. Ya que queremos crear una página `home` no añadimos ningún prefijo adicional a la ruta URL, la cual está designada por la cadena vacía "". Nosotros también importamos `include` en la segunda línea para de manera concisa agregar la aplicación `pages`a nuestro archivo `urls.py` principal.       
 
 
      
