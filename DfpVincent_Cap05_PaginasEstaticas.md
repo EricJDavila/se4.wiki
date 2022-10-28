@@ -86,7 +86,46 @@ Y en el archivo `home.html`se escribe este código:
 ## 5.5. URL y Vistas
 Cada página de nuestro proyecto Django necesita un archivo `urls.py` y un archivo `views.py` para que vaya junto con la plantilla. Para los principiantes es confuso el hecho que el orden realmente no importa aquí, y que necesitemos todos los tres archivos y muy frecuentemente un cuarto, `models.py`, para la base de datos. Generalmente yo prefiero arrancar con el archivo `urls.py` y comienzo a trabajar desde allí, pero no hay una "forma correcta" de construir estos archivos conectados a la web de Django.
 
-Empecemos con nuestro archivo `urls.py` a nivel de proyecto, para establecer la ruta apropiada para las páginas web dentro de la aplicación `pages`. Ya que queremos crear una página `home` no añadimos ningún prefijo adicional a la ruta URL, la cual está designada por la cadena vacía "". Nosotros también importamos `include` en la segunda línea para de manera concisa agregar la aplicación `pages`a nuestro archivo `urls.py` principal.       
+Empecemos con nuestro archivo `urls.py` a nivel de proyecto, para establecer la ruta apropiada para las páginas web dentro de la aplicación `pages`. Ya que queremos crear una página `home` no añadimos ningún prefijo adicional a la ruta URL, la cual está designada por la cadena vacía "". Nosotros también importamos `include` en la segunda línea para de manera concisa agregar la aplicación `pages`a nuestro archivo `urls.py` principal.
+
+```
+# En django_project/urls.py
+from django.contrib import admin
+from django.urls import path, include
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path("", include("pages.urls")),
+]
+```
+Después creamos un archivo `pages/urls.py`. Este archivo importará el `HomePageView` y establece la ruta, de nuevo, a una cadena vacía "". Note que nosotros proveemos un opcional, pero recomendado, `named URL` de "home" al final. Esto vendrá a la mano prontamente.
+
+```
+# En pages/urls.py
+from django.urls import path
+
+from .views import HomePageView
+
+urlpatterns = [
+    path("", HomePageView.as_view(), name="home"),
+]
+```       
+Finalmente nosotros necesitamos un archivo `views.py`. Nosotros nos podemos aplancar en el `TemplateView` que ya viene construido en Django, de forma que  lo único que necesitamos es especificar nuestra plantilla deseada, `home.html`.
+
+```
+# En pages/views.py
+from django.views.generic import TemplateView
 
 
+class HomePageView(TemplateView):
+    template_name = "home.html"
+```  
+
+Si se entra a `http://localhost:8000` se observa un error. Y si se envía el comando `docker-compose logs` en la terminal se responde que 'No existe el módulo pages.urls'. El problema es que falta actualizar el archivo `django_project/settings.py` y Django no lo hace a menos que Docker se pare y se vuelva a reiniciar. Nosotros podemos hacer lo mismo aquí escribiendo `docker-compose down` y luego `docker-compose up -d` para cargar los nuevos archivos de `bookstore` apropiadamente.
+
+Perfecto. Funcionó bien!
+
+## 5.6. Pruebas
+
+  
      
