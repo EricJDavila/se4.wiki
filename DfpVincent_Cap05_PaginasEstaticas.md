@@ -163,8 +163,24 @@ Encima del archivo importamos el `SimpleTestCase` también como el `reverse`, el
 
 Note que agregamos `self` como el primer argumento de cada prueba unitaria. Esta es `convención de Python` que es valiosa repetir. 
 
+Es mejor ser suficientemente descriptivo con sus nombres de pruebas unitarias, pero esté atento en que cada método debe arrancar con la palabra `test` para que sea corrida con la suite pruebas de Django.
 
+Las dos pruebas de aquí chequean el código de estado de el HTTP para ver si el código de la homepage es igual a 200, lo cual significa que la página existe. Esto no nos permite aún decir algo acerca del contenido de la página. Para la prueba `test_url_exist_at_correct_location` nosotros estamos creando una variable llamada `response` que tiene acceso a la homepage (/) y entonces usa el `assertEqual`de Python para chequear que el código de estado iguala a 200. Un patrón similar existe para `test_homepage_url_name` exepto que nosotros estamos llamando el nombre URL de home vía el método `reverse`. Recuerde que nosotros añadimos esto al archivo `pages/urls.py` comouna mejor prática. Aún si nosotros cambiamos la ruta actual de esta página en el futuro, nosotros podemos aún referirnos a ella por el mismo nombre URL home. Para correr nuestras pruebas ejecutamos el comando prologado con las instrucciones `docker-compose exec web` de forma que el corra dentro de Docker en sí mismo.
+
+```
+docker-compose exec web python manage.py test
+```       
+Las pruebas pasaron Ok.
+
+## 5.7. Probando las plantillas
+Hasta este momento hemos probado que la homepage existe, pero nosotros deberíamos confirmar que el usa la correcta plantilla. `SimpleTemplateUsed` viene con un método `assertTemplateUsed` precisamente para este propósito. Vamos a usarlo.
+
+## 5.8. Probando el HTML
+Confirmemos qie nuestra página tiene el código HTML correcto y qu eno tiene textos incorrectos. Es bueno siempre probar ambos,  la prueba que pasa y la prueba que nosotros esperamos que falle, realmente falle.
  
+## 5.9. Git
 
+## Conlcusión
+Hemos configurado nuestra plantilla y agregado la primera página a nuestro proyecto, una página home estática. También agregamos pruebas que _siempre_ deben ser incluídas con nuevos cambios de código. Algunos desarrolladores prefieren el método llamado _Desarrollo impulsado por pruebas_ donde ellos primero escriben la prueba y luego el código. Personalmente, yo prefiero escribir las pruebas _inmediatamente después_, lo cual es lo que hacemos aquí. Ambos enfoques trabajan, la cosa clave es ser riguroso con sus pruebas. Como los proyectos Django crecen rápidamente en tamaño, es difícil recordar todas las piezas del trabajo en su cabeza.
   
      
