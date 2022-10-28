@@ -126,6 +126,45 @@ Si se entra a `http://localhost:8000` se observa un error. Y si se envía el com
 Perfecto. Funcionó bien!
 
 ## 5.6. Pruebas
+Es tiempo de las pruebas. Para nuestra homepage podemos usar el `SimpleTestCase` de Django, el cual es un subconjunto especial del `TestCase` de Django y que está diseñado para páginas web que no tienen un modelo incluído.
+
+La realización de pruebas se puede sentir abrumadora al principio, pero rápidamente llega a ser un poco aburridora. Usted usará la misma estructura y técnicas, una y otra vez. Actualicemos el archivo `pages/test.py`. Primero probaremos la plantilla.
+
+```
+# En pages/test.py
+from django.test import SimpleTestCase
+from django.urls import reverse, resolve  # new
+
+from .views import HomePageView  # new
+
+
+class HomepageTests(SimpleTestCase):
+    def setUp(self):  
+        url = reverse("home")
+        self.response = self.client.get(url)
+
+    def test_url_exists_at_correct_location(self):
+        self.assertEqual(self.response.status_code, 200)
+
+    def test_homepage_template(self):
+        self.assertTemplateUsed(self.response, "home.html")
+
+    def test_homepage_contains_correct_html(self):
+        self.assertContains(self.response, "home page")
+
+    def test_homepage_does_not_contain_incorrect_html(self):
+        self.assertNotContains(self.response, "Hi there! I should not be on the page.")
+
+    def test_homepage_url_resolves_homepageview(self):  # new
+        view = resolve("/")
+        self.assertEqual(view.func.__name__, HomePageView.as_view().__name__)
+```
+Encima del archivo importamos el `SimpleTestCase` también como el `reverse`, el cual es útil para probar nuestro URL. Entonces creamos una clase llamada `HomepageTests` que extiende el `SimpleTestCase` y dentro de él agregamos un método para cada prueba unitaria.
+
+Note que agregamos `self` como el primer argumento de cada prueba unitaria. Esta es `convención de Python` que es valiosa repetir. 
+
+
+ 
 
   
      
