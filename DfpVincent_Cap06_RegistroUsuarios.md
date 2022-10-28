@@ -1,1 +1,2 @@
 # 6. Django para profesionales, capítulo 6. Registro de usuarios
+El registro de usuarios es una característica fundamental en cualquier sitio web dinámico. Y estará en nuestro proyecto de Bookstore. En este capítulo implementaremos las funcionalidades `log in`, `log out` y `sign up`. 
