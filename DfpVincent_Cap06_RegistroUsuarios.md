@@ -27,5 +27,7 @@ INSTALLED_APPS = [
 Hay 6 aplicaciones ya listas allí que Django nos provee, con las cuales potenciamos el sitio.
 
 ## 6.2. Auth, URLs y Vistas (Views)
-Para usar la aplicación `auth` construida internamente dentro de Django, nosotros explícitamente debemos agregarla a nuestro archivo `config/urls.py`. El enfoque más fácil es usar `accounts/` como el prefijo, ya que este es comúnmente usado en la comunidad Django. Haga el cambio de una línea de abajo. Note que como el archivo `urls.py` crece en longitud, agregar comentarios para cada tipo de URL-admin, user management, local apps, etc., ayuda a la lectura.          
+Para usar la aplicación `auth` construida internamente dentro de Django, nosotros explícitamente debemos agregarla a nuestro archivo `config/urls.py`. El enfoque más fácil es usar `accounts/` como el prefijo, ya que este es comúnmente usado en la comunidad Django. Haga el cambio de una línea de abajo. Note que como el archivo `urls.py` crece en longitud, agregar comentarios para cada tipo de URL-admin, user management, local apps, etc., ayuda a su lectura.
+
+          
     
