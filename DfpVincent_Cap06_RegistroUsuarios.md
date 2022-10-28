@@ -1,0 +1,1 @@
+6. Django para profesionales, capítulo 6. Registro de usuarios
