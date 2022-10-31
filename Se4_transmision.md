@@ -4,6 +4,6 @@ Este proyecto consiste en lograr la tranmisión de los datos recolectados en el 
 
 Hay varias tecnologías y protocolos de transmisión que se podrían utilizar para llevar los datos desde los sitios remotos hasta un concentrador central. En estos momentos para transmitir datos a través de largas distancias de varios kilómetros, considero que la transmisión LoRa es la más adecuada para realizar esta función.
 
-Transmisión LoRa    
+[Transmisión Lora.](https://github.com/EricJDavila/se4/wiki/Se4_Transmision_Lora)
 
 [Volver a página Home.](https://github.com/EricJDavila/se4/wiki/Home) 
