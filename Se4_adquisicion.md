@@ -1,4 +1,4 @@
-Esta es la página inicial del proyecto se4_adquicision.
+Esta es la página inicial del proyecto se4_adquisición.
 
 Este proyecto consiste en lograr la comunicación con los puertos RS-232 de las tarjetas de los controladores de cuatro (4) reconectadores de las subestaciones.
 
