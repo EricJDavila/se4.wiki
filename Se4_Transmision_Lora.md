@@ -11,7 +11,7 @@ Para desarrollar los ejercicios del libro los requerimientos técnicos que se ne
 4. Un sensor DHT11 Keyes para leer datos de temperatura y humedad.
 
 ## Protocolo LoRa inalámbrico y computación de frontera
-La _LoRaWAN_ es una arquitectura de red que usa una topología de _estrella de estrellas_, en la cual la puerta de enlace transmite mensajes entre _dispositivos de frontera_.  
+La _LoRaWAN_ es una arquitectura de red que usa una topología de _estrella de estrellas_, en la cual la puerta de enlace transmite mensajes entre _dispositivos de frontera_. En América se usa la frecuencia de transmisión de 915,433 MHz, mientras que en Europa se usa la frecuencia de 868.  
 
 
 
