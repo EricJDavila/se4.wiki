@@ -12,4 +12,10 @@ La observabilidad se refiere a recopilar la mayor cantidad de información posib
 
 Los tres pilares de la observabilidad: son **las métricas**, **los registros (logs)** y **los seguimientos (traces)**. Grafana Cloud los habilita a todos.
 
+## Métricas y visualizaciones
+Las métricas te dicen cuánto existe de algo, como cuánta memoria tiene disponible un sistema informático o cuántos centímetros de largo tiene un escritorio. En el caso de Grafana, las métricas son más útiles cuando se registran repetidamente a lo largo del tiempo. Esto nos permite comparar cosas como cómo la ejecución de un programa afecta la disponibilidad de los recursos del sistema.
+
+Métricas como estas se almacenan en una **base de datos de series temporales (TSDB)**, como Prometheus, registrando una métrica y emparejando esa entrada con una marca de tiempo. Cada TSDB usa un modelo de datos ligeramente diferente, pero todos combinan estos dos aspectos y Grafana Cloud puede aceptar sus diferentes formatos de métricas para la visualización.
+
+Por ejemplo, uno podría estar interesado en comparar el rendimiento de E/S del sistema a medida que aumenta la cantidad de usuarios durante una mañana mientras muchos usuarios de una empresa se conectan para comenzar sus días de trabajo.
       
