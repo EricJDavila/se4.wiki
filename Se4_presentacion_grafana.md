@@ -1,1 +1,15 @@
-# Se4 presentación con Grafana
+# Se4_presentación con Grafana
+La información contenida en estas páginas esta basada inicialmente en https://grafana.com/docs/grafana-cloud/, que es la página oficial de Grafana.
+
+Grafana Cloud es una **plataforma de observabilidad**, es decir una plataforma de monitoreo, con alta disponibilidad, que es escalable, con buen desempeño, para nuestras aplicaciones e infraestructura de computación, ya sea que los datos vivan en los servicios de *Grafana Cloud Metrics** o en sus ambientes de de sus propios equipos o en sus ambientes de nube propios. Grafana tiene soporte nativo para muchas fuentes de datos como **Prometheus**. Todo lo que usted tiene que hacer para comenzar a crear _tableros de instrumentos_ ("dashboards") y consultar datos de métricas es configurar las fuentes de datos en Grafana Cloud.
+
+## ¿Qué es observabilidad?
+Observabilidad no es exactamente lo mismo que monitoreo. El monitoreo mide algo y luego evalúa el resultado de esa medición contra un estándar definido para decirle si algo es bueno o malo, si funciona dentro de los parámetros adecuados o fuera de ellos.
+
+En la computación en la nube, la verdadera constante es el cambio. No puede comparar su sistema con un diagrama de arquitectura para saber si las cosas están funcionando según lo diseñado cuando el sistema constantemente genera nuevos recursos y destruye nodos innecesarios en respuesta a la carga del sistema. No sabemos cómo debería verse la regla, y mucho menos cómo medirla.
+
+La observabilidad se refiere a recopilar la mayor cantidad de información posible para permitir que los operadores del sistema, los profesionales de DevOps y los ingenieros de confiabilidad del sitio hagan preguntas sobre esa información. Son preguntas que no se anticipan de antemano, como supone el monitoreo, sino preguntas que surgen debido a eventos inesperados o novedosos dentro de un sistema.
+
+Los tres pilares de la observabilidad: son las métricas, los registros (logs) y los seguimientos (traces). Grafana Cloud los habilita a todos.
+
+      
