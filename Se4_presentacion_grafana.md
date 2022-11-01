@@ -29,4 +29,10 @@ El orden que se seguirá en este libro es el siguiente:
 * A partir de ahí, implementará Grafana en su propio entorno.
 * Lo conectará a sus propios datos.
 * Administrará el acceso y los permisos de los usuarios a esos datos.
+* A continuación, verá cómo diseñar tableros hermosos y efectivos que muestren sus datos de la manera más significativa.
+* Aprenderá a crear potentes flujos de trabajo que guíen a las personas hacia la información más relevante, incluso cuando esa información esté dispersa en muchas herramientas y sistemas de almacenamiento.
+* Las plantillas y las variables le permitirán crear vistas completas de los datos con un esfuerzo mínimo, y las alertas le advertirán sobre los problemas que se producen cuando está ocupado en otro lugar.
+* Finalmente, explorará todo el poder y la extensibilidad de Grafana. Verá cómo escalar Grafana y tratar su configuración y tableros como código. 
+* Utilizará la API de Grafana para automatizar procesos y aprovisionar nuevos entornos. 
+* Incluso podrá echar un vistazo a algunas de las mejoras disponibles en la versión Enterprise de Grafana.
       
