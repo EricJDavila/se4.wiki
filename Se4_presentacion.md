@@ -11,6 +11,10 @@ Se pretende que los usuarios autorizados puedan consultar esta presentación des
 ## 1.1. Plataformas y marco de sitio Web
 Para el sitio web del MPV (Mínimo Producto Viable) utilizaremos inicialmente el marco Django. Las razones para esto es que es un marco que trae incluidas las características que requerimos para presentar una solución de manera rápida. En especial, se valora la autorización de usuarios.
 
+20221101. Se presentó un pivote. Se utilizrá en vez de Django la aplicación **Grafana** junto con la aplicación **Prometheus**.
+
+[Grafana.](https://github.com/EricJDavila/se4/wiki/Se4_presentacion_grafana)  
+
 Se elaborará un proyecto se4_presentacion_01 con el marco Django que incluya lo siguiente:
 
 1. Autenticación de usuarios, que solo permita tener acceso a ciertas páginas.
