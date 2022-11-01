@@ -10,6 +10,6 @@ En la computación en la nube, la verdadera constante es el cambio. No puede com
 
 La observabilidad se refiere a recopilar la mayor cantidad de información posible para permitir que los operadores del sistema, los profesionales de DevOps y los ingenieros de confiabilidad del sitio hagan preguntas sobre esa información. Son preguntas que no se anticipan de antemano, como supone el monitoreo, sino preguntas que surgen debido a eventos inesperados o novedosos dentro de un sistema.
 
-Los tres pilares de la observabilidad: son las métricas, los registros (logs) y los seguimientos (traces). Grafana Cloud los habilita a todos.
+Los tres pilares de la observabilidad: son **las métricas**, **los registros (logs)** y **los seguimientos (traces)**. Grafana Cloud los habilita a todos.
 
       
