@@ -1,9 +1,9 @@
-# Se4_presentación con Grafana
+# 20. Se4_presentación con Grafana
 **La información contenida en las siguientes líneas esta basada inicialmente en https://grafana.com/docs/grafana-cloud/, que es la página oficial de Grafana**.
 
 Grafana Cloud es una **plataforma de observabilidad**, es decir una plataforma de monitoreo, con alta disponibilidad, que es escalable, con buen desempeño, para nuestras aplicaciones e infraestructura de computación, ya sea que los datos vivan en los servicios de *Grafana Cloud Metrics** o en sus ambientes de de sus propios equipos o en sus ambientes de nube propios. Grafana tiene soporte nativo para muchas fuentes de datos como **Prometheus**. Todo lo que usted tiene que hacer para comenzar a crear _tableros de instrumentos_ ("dashboards") y consultar datos de métricas es configurar las fuentes de datos en Grafana Cloud.
 
-## ¿Qué es observabilidad?
+## 20.1. ¿Qué es observabilidad?
 Observabilidad no es exactamente lo mismo que monitoreo. El monitoreo mide algo y luego evalúa el resultado de esa medición contra un estándar definido para decirle si algo es bueno o malo, si funciona dentro de los parámetros adecuados o fuera de ellos.
 
 En la computación en la nube, la verdadera constante es el cambio. No puede comparar su sistema con un diagrama de arquitectura para saber si las cosas están funcionando según lo diseñado cuando el sistema constantemente genera nuevos recursos y destruye nodos innecesarios en respuesta a la carga del sistema. No sabemos cómo debería verse la regla, y mucho menos cómo medirla.
@@ -12,7 +12,7 @@ La observabilidad se refiere a recopilar la mayor cantidad de información posib
 
 Los tres pilares de la observabilidad: son **las métricas**, **los registros (logs)** y **los seguimientos (traces)**. Grafana Cloud los habilita a todos.
 
-## Métricas y visualizaciones
+## 20.2. Métricas y visualizaciones
 Las métricas te dicen cuánto existe de algo, como cuánta memoria tiene disponible un sistema informático o cuántos centímetros de largo tiene un escritorio. En el caso de Grafana, las métricas son más útiles cuando se registran repetidamente a lo largo del tiempo. Esto nos permite comparar cosas como cómo la ejecución de un programa afecta la disponibilidad de los recursos del sistema.
 
 Métricas como estas se almacenan en una **base de datos de series temporales (TSDB)**, como Prometheus, registrando una métrica y emparejando esa entrada con una marca de tiempo. Cada TSDB usa un modelo de datos ligeramente diferente, pero todos combinan estos dos aspectos y Grafana Cloud puede aceptar sus diferentes formatos de métricas para la visualización.
@@ -20,4 +20,7 @@ Métricas como estas se almacenan en una **base de datos de series temporales (T
 Por ejemplo, uno podría estar interesado en comparar el rendimiento de E/S del sistema a medida que aumenta la cantidad de usuarios durante una mañana mientras muchos usuarios de una empresa se conectan para comenzar sus días de trabajo.
 
 **La información de las siguientes líneas está basada en el libro de Ronald McCollam: "Getting Started with Grafana" (2022)**, en  https://learning.oreilly.com/library/view/getting-started-with/9781484283097/html/521586_1_En_BookFrontmatter_OnlinePDF.xhtml
+
+## 20.3. Introducción
+
       
