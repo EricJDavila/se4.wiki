@@ -23,4 +23,10 @@ Por ejemplo, uno podría estar interesado en comparar el rendimiento de E/S del 
 
 ## 20.3. Introducción
 Grafana es el _estándar de oro_ para la visualización de datos en vivo y en tiempo real. Funciona con sus herramientas existentes y habla con sus datos donde residen. En lugar de ingerir volcados de CSV estáticos en un momento dado, Grafana ejecuta consultas en bases de datos o servicios. Olvídese de exportar e importar, no es necesario copiar ni mover datos; Grafana se asienta sobre su infraestructura existente y le permite verla de manera directa.
+
+El orden que se seguirá en este libro es el siguiente:
+* Primero aprenderá cómo comenzar a usar Grafana en la nube y cómo crear tableros simples.
+* A partir de ahí, implementará Grafana en su propio entorno.
+* Lo conectará a sus propios datos.
+* Administrará el acceso y los permisos de los usuarios a esos datos.
       
