@@ -1,5 +1,5 @@
 # Se4_presentación con Grafana
-La información contenida en estas páginas esta basada inicialmente en https://grafana.com/docs/grafana-cloud/, que es la página oficial de Grafana.
+La información contenida en las siguientes líneas esta basada inicialmente en https://grafana.com/docs/grafana-cloud/, que es la página oficial de Grafana.
 
 Grafana Cloud es una **plataforma de observabilidad**, es decir una plataforma de monitoreo, con alta disponibilidad, que es escalable, con buen desempeño, para nuestras aplicaciones e infraestructura de computación, ya sea que los datos vivan en los servicios de *Grafana Cloud Metrics** o en sus ambientes de de sus propios equipos o en sus ambientes de nube propios. Grafana tiene soporte nativo para muchas fuentes de datos como **Prometheus**. Todo lo que usted tiene que hacer para comenzar a crear _tableros de instrumentos_ ("dashboards") y consultar datos de métricas es configurar las fuentes de datos en Grafana Cloud.
 
@@ -18,4 +18,6 @@ Las métricas te dicen cuánto existe de algo, como cuánta memoria tiene dispon
 Métricas como estas se almacenan en una **base de datos de series temporales (TSDB)**, como Prometheus, registrando una métrica y emparejando esa entrada con una marca de tiempo. Cada TSDB usa un modelo de datos ligeramente diferente, pero todos combinan estos dos aspectos y Grafana Cloud puede aceptar sus diferentes formatos de métricas para la visualización.
 
 Por ejemplo, uno podría estar interesado en comparar el rendimiento de E/S del sistema a medida que aumenta la cantidad de usuarios durante una mañana mientras muchos usuarios de una empresa se conectan para comenzar sus días de trabajo.
+
+** La información de las siguientes líneas está basada en el libro de Ronald McCollam: "Getting Started with Grafana" (2022) en  https://learning.oreilly.com/library/view/getting-started-with/9781484283097/html/521586_1_En_BookFrontmatter_OnlinePDF.xhtml
       
