@@ -22,5 +22,5 @@ Por ejemplo, uno podría estar interesado en comparar el rendimiento de E/S del 
 **La información de las siguientes líneas está basada en el libro de Ronald McCollam: "Getting Started with Grafana" (2022)**, en  https://learning.oreilly.com/library/view/getting-started-with/9781484283097/html/521586_1_En_BookFrontmatter_OnlinePDF.xhtml
 
 ## 20.3. Introducción
-Grafana es el _estándar de oro_ para la visualización de datos en vivo y en tiempo real. Funciona con sus herramientas existentes y habla con sus datos donde residen. En lugar de ingerir volcados de CSV estáticos en un momento dado, Grafana ejecuta consultas en bases de datos o servicios. Olvídese de exportar e importar, no es necesario copiar ni mover datos; Grafana se asienta sobre su infraestructura existente y precisamente le permite verla.
+Grafana es el _estándar de oro_ para la visualización de datos en vivo y en tiempo real. Funciona con sus herramientas existentes y habla con sus datos donde residen. En lugar de ingerir volcados de CSV estáticos en un momento dado, Grafana ejecuta consultas en bases de datos o servicios. Olvídese de exportar e importar, no es necesario copiar ni mover datos; Grafana se asienta sobre su infraestructura existente y le permite verla de manera directa.
       
