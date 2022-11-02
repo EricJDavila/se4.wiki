@@ -56,6 +56,17 @@ Los _cuadros de mando_ son la parte más importante de Grafana y como tal ocupan
 Un _cuadro de mando_ es una colección de _páneles_. Los _páneles_ son las reales cartas, gráficas, números, tablas y otros objetos que muestran los datos. Por diseño, Grafana puede usar cualquier pánel con cualquier fuente de datos, de forma que sin considerar de dónde están sus datos, usted tiene las mismas opciones para visualizarlos. Esto significa que usted puede combinar datos de múltiples y diferentes fuentes de datos y aún tener una representación uniforme de todo en un solo lugar. Hay muchos tipos de _páneles_ en Grafana, por lo que probablemente alguno de ellos cubrirá la forma como usted quiere representar sus datos. Pero además, con los _plugins_ se pueden agregar páneles que ofrecen adicionales formas de visualizar sus datos.       
 
 #### 20.4.2.3. Opciones de Cuadros de Mando
+Cuando se tenga abierto un _cuadro de mando_ se verá un conjunto de controles del _cuadro de mando_. En la parte superior izquierad se verá la carpeta del _cuadro de mando_ y sus subcarpetas. El ícono de la parte superior más a la derecha, con una forma de un engranaje, permitirá abrir el menú para los _ajustes del cuadro de mando_. El ícono de la parte superior más a la derecha, con una forma de pantalla, permitirá cambia el _modo de vista_ de Grafana.
 
+##$ 2.4.3. Creación del primer Cuadro de Mando
+Inicialmente crearemos algunos datos de muestra aleatorios, para tener una primera impresión del usos de Grafana.
+
+#### 2.4.3.1. Agregando páneles
+En la _barra de navegación_ escoja el ícocon cuatro cudarados y luego seleccione _agregar cuadro de mando_. Escoja agregar panel y luego aplique. Se mostrará una gráfica de línea de una serie de tiempo.
+
+Luego vuelva a escojer agregar panel. En la parte superior de la configuración del panel escoja la flecha de menú desplegable y seleccione "Gauge" y luego aplique. 
+
+#### 2.4.3.2. Trabajando con páneles
+ 
  
       
