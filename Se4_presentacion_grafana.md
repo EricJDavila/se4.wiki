@@ -51,7 +51,11 @@ Aunque se revisará la funcionalidad de Grafana en más detalle, primero se toma
 * En la izquierda está una barra de menú con un conjunto de íconos de arriba a abajo. Esta es la _barra de navegación_ de Grafana, la cual provee enlaces rápidos a las funcionalidades principales ofrecidas por Grafana. La “G” naranja estilizada en la parte superior de la barra de navegación es el logotipo de Grafana, y al hacer clic en ella, siempre accederá a la página de inicio de Grafana. De forma predeterminada, esta página es una descripción general de los paneles y alertas que ha configurado, además de enlaces útiles para instalar complementos y administrar su cuenta de Grafana Cloud. Pero esto se puede personalizar o se puede configurar para presentar cualquier tablero que desee. Los otros botones hacia abajo, en la barra de navegación, le ayudarán a encontrar o crear _tableros de control o cuadros de mando (dashboards)_, explorar datos, crear y manejar reportes y alertas, manejar fuentes de datos y otros ajustes, y exponer funcionalidades extras ofrecidas por _plugins_.
 
 #### 20.4.2.2. Cuadros de mando (dashboard) y páneles
-Los _cuadros de mando_ son la parte más importante de Grafana y como tal ocupan el mayor espacio en la interfase. Todo fuera de los controles del _cuadro de mando_, en la parte de arriba de la pantalla y en la _barra de navegación_ es el espacio del _cuadro de mando_.   
+Los _cuadros de mando_ son la parte más importante de Grafana y como tal ocupan el mayor espacio en la interfase. Todo fuera de los controles del _cuadro de mando_, en la parte de arriba de la pantalla y en la _barra de navegación_ es el espacio del _cuadro de mando_.
+
+Un _cuadro de mando_ es una colección de _páneles_. Los _páneles_ son las reales cartas, gráficas, números, tablas y otros objetos que muestran los datos. Por diseño, Grafana puede usar cualquier pánel con cualquier fuente de datos, de forma que sin considerar de dónde están sus datos, usted tiene las mismas opciones para visualizarlos. Esto significa que usted puede combinar datos de múltiples y diferentes fuentes de datos y aún tener una representación uniforme de todo en un solo lugar. Hay muchos tipos de _páneles_ en Grafana, por lo que probablemente alguno de ellos cubrirá la forma como usted quiere representar sus datos. Pero además, con los _plugins_ se pueden agregar páneles que ofrecen adicionales formas de visualizar sus datos.       
+
+#### 20.4.2.3. Opciones de Cuadros de Mando
 
  
       
