@@ -45,4 +45,10 @@ Afortunadamente, Grafana también está disponible en la forma de software como 
 Inicie visitando la página web [www.grafana.com](www.grafana.com) y oprima el boton **Crear una cuenta gratis**. La cuenta que ya creamos está en la dirección [ericdavila.grafana.net](https://ericdavila.grafana.net/a/cloud-home-app). 
 
 ### 20.4.2. Un rápido repaso de Grafana en la nube
+Aunque se revisará la funcionalidad de Grafana en más detalle, primero se tomará un tour de la interfase.  
+
+#### 20.4.2.1. Navegando por Grafana
+* En la izquierda está una barra de menú con un conjunto de íconos de arriba a abajo. Esta es la _barra de navegación_ de Grafana, la cual provee enlaces rápidos a las funcionalidades principales ofrecidas por Grafana. La “G” naranja estilizada en la parte superior de la barra de navegación es el logotipo de Grafana, y al hacer clic en ella, siempre accederá a la página de inicio de Grafana. De forma predeterminada, esta página es una descripción general de los paneles y alertas que ha configurado, además de enlaces útiles para instalar complementos y administrar su cuenta de Grafana Cloud. Pero esto se puede personalizar o se puede configurar para presentar cualquier tablero que desee.
+
+ 
       
