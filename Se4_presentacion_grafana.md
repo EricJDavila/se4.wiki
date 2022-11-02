@@ -62,11 +62,14 @@ Cuando se tenga abierto un _cuadro de mando_ se verá un conjunto de controles d
 Inicialmente crearemos algunos datos de muestra aleatorios, para tener una primera impresión del usos de Grafana.
 
 #### 2.4.3.1. Agregando páneles
-En la _barra de navegación_ escoja el ícocon cuatro cudarados y luego seleccione _agregar cuadro de mando_. Escoja agregar panel y luego aplique. Se mostrará una gráfica de línea de una serie de tiempo.
+En la _barra de navegación_ escoja el ícono de cuatro cuadrados y luego seleccione _agregar cuadro de mando_. Escoja agregar panel y luego aplique. Se mostrará una gráfica de línea de una serie de tiempo.
 
 Luego vuelva a escojer agregar panel. En la parte superior de la configuración del panel escoja la flecha de menú desplegable y seleccione "Gauge" y luego aplique. 
 
 #### 2.4.3.2. Trabajando con páneles
+Se puede cambiar el tamaño y la proporción de un panel solo con hacerle click y arrastrar. Para mover un panel, haga click y mantenga en el _título del panel_ y arrastre hasta donde lo quiera ubicar. Los otros páneles se reajustarán, ya que los _tableros de mando de Grafana_están arreglados en una malla. Los páneles automáticamente se ubicarán en la locación de malla más cercana, aeegurando que nada quede perdido o escondido detrás de otro panel.
+
+
  
  
       
