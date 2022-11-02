@@ -51,7 +51,7 @@ Aunque se revisará la funcionalidad de Grafana en más detalle, primero se toma
 * En la izquierda está una barra de menú con un conjunto de íconos de arriba a abajo. Esta es la _barra de navegación_ de Grafana, la cual provee enlaces rápidos a las funcionalidades principales ofrecidas por Grafana. La “G” naranja estilizada en la parte superior de la barra de navegación es el logotipo de Grafana, y al hacer clic en ella, siempre accederá a la página de inicio de Grafana. De forma predeterminada, esta página es una descripción general de los paneles y alertas que ha configurado, además de enlaces útiles para instalar complementos y administrar su cuenta de Grafana Cloud. Pero esto se puede personalizar o se puede configurar para presentar cualquier tablero que desee. Los otros botones hacia abajo, en la barra de navegación, le ayudarán a encontrar o crear _tableros de control o cuadros de mando (dashboards)_, explorar datos, crear y manejar reportes y alertas, manejar fuentes de datos y otros ajustes, y exponer funcionalidades extras ofrecidas por _plugins_.
 
 #### 20.4.2.2. Cuadros de mando (dashboard) y páneles
-Los __cuadros de mando__    
+Los **_cuadros de mando_**    
 
  
       
