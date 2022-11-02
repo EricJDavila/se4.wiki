@@ -35,4 +35,16 @@ El orden que se seguirá en este libro es el siguiente:
 * Finalmente, explorará todo el poder y la extensibilidad de Grafana. Verá cómo escalar Grafana y tratar su configuración y tableros como código. 
 * Utilizará la API de Grafana para automatizar procesos y aprovisionar nuevos entornos. 
 * Incluso podrá echar un vistazo a algunas de las mejoras disponibles en la versión Enterprise de Grafana.
+
+## 20.4. Grafana en la nube (Capítulo 1)
+Como una herramienta de código abierto ampliamente utilizada, Grafana se puede implementar en un número casi ilimitado de formas y en escalas que van desde una sola instancia en una Raspberry Pi de bolsillo hasta implementaciones multirregionales de alta disponibilidad con cientos de nodos. Descubrir la mejor manera de implementarlo para su propio entorno puede parecer un poco desalentador.
+
+Afortunadamente, Grafana también está disponible en la forma de software como servicio (SaaS), lo que significa que otra persona ya ha hecho todo el trabajo para configurarlo correctamente y ponerlo a su disposición para registrarse y usarlo automáticamente. Dado que Grafana es de código abierto, cualquiera puede alojar un servicio SaaS Grafana. Y debido a que Grafana continúa creciendo en popularidad, hay un número creciente para elegir.
+
+### Creación de una cuenta en Grafana Cloud
+Inicie visitando la página web [www.grafana.com](www.grafana.com) y oprima el boton **Crear una cuenta gratis**. La cuenta que ya creamos está en la dirección [ericdavila.grafana.net](https://ericdavila.grafana.net/a/cloud-home-app) 
+
+
+
+### 20.4.2. Un rápido repaso de Grafana en la nube
       
